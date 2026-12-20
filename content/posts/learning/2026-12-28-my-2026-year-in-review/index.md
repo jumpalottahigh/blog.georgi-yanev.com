@@ -21,11 +21,11 @@ ogImage: './my-2026-year-in-review-1.jpg'
 - [Exactly where I need to be...](#exactly-where-i-need-to-be)
 - [🏋️‍♂️ CrossFit and training journey](#crossfit)
 - [🏃‍♂️💨 Hyrox](#hyrox)
+- [Helsinki Midnight Run 2026](#helsinki-midnight-run)
 - [🏥 Rhabdomyolysis](#rhabdo)
 - [🇧🇬 Bulgaria trip](#bg)
 - [❤️ Love](#love)
 - [🏥 Health and wellbeing](#health-and-wellbeing)
-- [Helsinki Midnight Run 2026](#helsinki-midnight-run)
 - [⬜ Goals for 2027](#goals)
 
 ### <span id="overview" class="offset-top-nav">A Year of Transformation <br/> <em><small>...in short stories</small></em></span>
@@ -103,7 +103,26 @@ It's an interesting feeling this - to be where you feel you should be. It's very
 
 <div class="image-grid">
 
-![TODO](my-2026-year-in-review-3.jpg)
+![Spring Throwdown athlete photo - North Engine CrossFit](my-2026-year-in-review-3.jpg)
+![Group photo with friends at the gym](my-2026-year-in-review-33.jpg)
+![Competition results - 10th place with 408 points](my-2026-year-in-review-34.jpg)
+![Weigh-in at 78.2kg](my-2026-year-in-review-35.jpg)
+![Clean 1RM PR - 105kg](my-2026-year-in-review-36.jpg)
+![Morning run around Helsinki - 8.29km](my-2026-year-in-review-37.jpg)
+![Loaded barbell on the gym floor](my-2026-year-in-review-38.jpg)
+![4th year in the CrossFit Open - 80th percentile in 2026](my-2026-year-in-review-39.jpg)
+![Afternoon run around Länsi-Taasjärvi - 7.73km](my-2026-year-in-review-40.jpg)
+![Workout score tally in chalk on the floor](my-2026-year-in-review-41.jpg)
+![2nd fastest 5K in Bulgaria - 5.51km at 4:59/km](my-2026-year-in-review-42.jpg)
+![Fastest 15K ever - 15.14km in Helsinki](my-2026-year-in-review-43.jpg)
+![15K run route around Helsinki](my-2026-year-in-review-44.jpg)
+![15K run splits with a fast finish](my-2026-year-in-review-45.jpg)
+![Afternoon run around central Helsinki - 8.28km at 5:41/km](my-2026-year-in-review-46.jpg)
+![Track run - 2.87km at 4:12/km](my-2026-year-in-review-47.jpg)
+![Fastest mile ever](my-2026-year-in-review-48.jpg)
+![New all-time bests for 1 mile, 1K and 1/2 mile](my-2026-year-in-review-49.jpg)
+![Power snatch 3RM up to 70kg](my-2026-year-in-review-50.jpg)
+![Front rack at the Spring Throwdown competition](my-2026-year-in-review-51.jpg)
 
 </div>
 
@@ -149,6 +168,15 @@ And this year I did a bunch of running in preparation for Hyrox and in my desire
 
 #### <span id="hyrox" class="offset-top-nav">🏃‍♂️💨 Hyrox</span>
 
+<div class="image-grid">
+
+![Hyrox Helsinki 2026 Men Pro start list](my-2026-year-in-review-10.jpg)
+![Hyrox wristbands and start number on my arm](my-2026-year-in-review-11.jpg)
+![Sandbag lunges at Hyrox Helsinki](my-2026-year-in-review-12.jpg)
+![Farmers carry at Hyrox Helsinki](my-2026-year-in-review-13.jpg)
+
+</div>
+
 Ah, what a vibe! A lot more so than I would have expected! It felt great being there. Of coarse the entire build up was perhaps an important part of the story. Starting to do more runs (thanks to the "early" Finnish spring - 7 degrees in March is quite the luxory and pretty rare for here, at least based on my experience over the past 15 years; thanks to my inner motivation and absolutely not least thanks to very important for me external support and motivation too!). Another type of prep was buying a 1 month subscription to OCR factory and being able to go there and train a few times, I think I went perhaps in total maybe 5-6 times, but nevertheless, it was great! A dedicated Hyrox facility with some other fun things in there too, like the bar ladder and other obstacle course race challenges. It was fun and it was a good way to get some extra prep and an idea of how heavy really the men pro sleds are going to be - 202kg sled for sled push and 154kg sled on the sled pull station.
 
 Somethings I was decent at, others - it was clear I needed to improve but one thing that started to be aparent and I enjoyed a lot - I did notice a big improvement to my cardio engine - basically hearthrate was going down faster after tough workouts and it wasn't rising too high in the first place during some workouts. If I could give the improvement a number based on feel, I feel like overall, I must have improved about 20-25% in that regard and it felt great! It felt meaningful enough in the small amount of time it happened in - from March to May. Of course, because we kept going for some runs throughout the rest of the year and even our gym started introducing hybrid classes which have some Hyrox flavor and movements, the improvement continued so I guess that number I'm assigning - 20-25% is my overall improvement for this year so far, not just by the Hyrox race in May. But that being said, yes, I felt some improvement already back then.
@@ -173,17 +201,28 @@ TODO: update with new race outcome
 
 </div>
 
-#### Helsinki Midnight Run
+#### <span id="helsinki-midnight-run" class="offset-top-nav">Helsinki Midnight Run</span>
 
 <div class="image-grid">
 
-![TODO](my-2026-year-in-review-5.jpg)
+![Post-race selfie with the medal at Helsinki Midnight Run 2026](my-2026-year-in-review-5.jpg)
+![Helsinki Midnight Run 2026 10km result - 48:10](my-2026-year-in-review-8.jpg)
+![Helsinki Midnight Run 2026 pace, placings and split times](my-2026-year-in-review-9.jpg)
 
 </div>
 
 TODO:
 
-#### <span id="#rhabdo" class="offset-top-nav">Rhabdomyolysis</span>
+#### <span id="rhabdo" class="offset-top-nav">Rhabdomyolysis</span>
+
+<div class="image-grid">
+
+![Long hospital parking tickets](my-2026-year-in-review-52.jpg)
+![On an IV drip in the hospital bed](my-2026-year-in-review-53.jpg)
+![Hospital breakfast selfie](my-2026-year-in-review-54.jpg)
+![Empty hospital room with a wheelchair](my-2026-year-in-review-55.jpg)
+
+</div>
 
 Some stories, however, have some ups and downs. And here comes a major down and somewhat dangerous part of my story this year. **My experience with Rhabdomyolysis**. I had no idea I had it, and I found out later that not only it could be a dangerous thing to have, but it can literally kill you if left untreated quick. Yikes!
 The whole thing was rather random! I did Hyrox on May 9th, sure, my calves cramped, unfortunate, but all was fine and I recovered. I trained a bit, but in fact also took a nice break before my next event - Spring Throwdown on May 23rd. The competition was fun, yes, I was fatigued and it felt heavy, but also not really anything crazy! I really can't put my finger on it. But I might have been a bit more careless with recovery, sleep and nutrition around those days. The maybe one very odd sign and a quick give-away of what was going on was that trying to sleep already on Saturday night I could not stay in any other position than being on my back. Not to any other side because it hurt a lot in my legs (quads and hips). But I thought it was a normal soreness from the event. Sunday was kinda fine, on Monday I even went to the office to work and walked around but started even slightly limping, which was weird! Tuesday I was limping A LOT, it was difficult to walk with the right leg. I tried moving it a bit, I even went for a massage and a part of me wonders if that wasn't a mistake, but if I recall, it felt good at the time and I wanted to help recovery as much as possible, because as soon as the week after I would need to be carrying heavy suitcases during our Bulgarian vacation!
@@ -203,13 +242,36 @@ It was very nice to soon go back home! I was excited and it felt good!
 
 <div class="image-grid">
 
-![TODO](my-2026-year-in-review-6.jpg)
+![Selfie with Anton on the plane to Bulgaria](my-2026-year-in-review-6.jpg)
+![Painted church interior](my-2026-year-in-review-14.jpg)
+![Mountain views](my-2026-year-in-review-15.jpg)
+![Electrolytes packed for the trip](my-2026-year-in-review-16.jpg)
+![Road trip snacks in the car](my-2026-year-in-review-17.jpg)
+![Anton playing in the sand at the beach](my-2026-year-in-review-18.jpg)
+![Burgas Airport parking ticket](my-2026-year-in-review-19.jpg)
+![Ice cream and iced coffee with Anton](my-2026-year-in-review-20.jpg)
+![EU, Bulgarian and city flags](my-2026-year-in-review-21.jpg)
+![Anton and a cat](my-2026-year-in-review-22.jpg)
+![Anton with family at the park](my-2026-year-in-review-23.jpg)
+![Anton and me on the bear statue](my-2026-year-in-review-24.jpg)
+![Breakfast at the family table](my-2026-year-in-review-25.jpg)
+![Playing chess](my-2026-year-in-review-26.jpg)
+![Selfie with Anton in the park](my-2026-year-in-review-27.jpg)
+![Fountains at sunset](my-2026-year-in-review-28.jpg)
+![Mirror selfie with Anton](my-2026-year-in-review-29.jpg)
+![Selfie with the family dog](my-2026-year-in-review-30.jpg)
+![Arriving at the apartment block with the suitcase](my-2026-year-in-review-31.jpg)
+![Anton having fish for dinner](my-2026-year-in-review-32.jpg)
 
 </div>
 
 TODO:
 
 #### <span id="love" class="offset-top-nav">❤️ Love</span>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Cinnamon Girl</strong> · Lana Del Rey</span><span class="song-link-sources"><a href="https://open.spotify.com/track/2mdEsXPu8ZmkHRRtAdC09e" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=DCYmJDO2_IE" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/2mdEsXPu8ZmkHRRtAdC09e?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Cinnamon Girl by Lana Del Rey on Spotify"></iframe>
 
 <div class="image-grid">
 
@@ -291,3 +353,9 @@ TODO: Closing thoughts.
 TODO: ask Iines, but search for her name and re-write sections if she wants me to
 
 TODO: BONUS: - interactive section for some ways of the reader to interact, send messages button to IG, or smth else fun
+
+TODO: check on my tiktok account somehow when/what videos I posted and how to use them here without accessing my TikTok
+
+TODO: videos to take screenshots from (1 in hyrox, some in crossfit, ),
+
+TODO: Add images froms Hyrox 2!
