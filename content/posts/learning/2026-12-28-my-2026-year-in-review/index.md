@@ -12,20 +12,21 @@ tags:
 affiliate: 'Links to Banggood or Amazon in this article are affiliate links and would support the blog if used to make a purchase.'
 ogKeywords: 'growth mindset, learning, evolving, developing, studying, improvement, goal list, progress, taking a look back, looking ahead, 2026'
 ogDescription: 'My 2026 Year in Review.'
-ogImage: './my-2026-year-in-review-1.jpg'
+ogImage: './my-2026-year-in-review-69.jpg'
 ---
 
 #### Table of contents
 
 - [🖼️ Theme of the year and overview of the goals for 2026](#overview)
-- [Exactly where I need to be...](#exactly-where-i-need-to-be)
 - [🏋️‍♂️ CrossFit and training journey](#crossfit)
 - [🏃‍♂️💨 Hyrox](#hyrox)
-- [Helsinki Midnight Run 2026](#helsinki-midnight-run)
+- [🌃 Helsinki Midnight Run 2026](#helsinki-midnight-run)
 - [🏥 Rhabdomyolysis](#rhabdo)
 - [🇧🇬 Bulgaria trip](#bg)
 - [❤️ Love](#love)
 - [🏥 Health and wellbeing](#health-and-wellbeing)
+- [🥛 Always glass half full!](#always-half-full)
+- [🤖 Being human in the age of AI](#human-in-the-age-of-ai)
 - [⬜ Goals for 2027](#goals)
 
 ### <span id="overview" class="offset-top-nav">A Year of Transformation <br/> <em><small>...in short stories</small></em></span>
@@ -67,9 +68,178 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 
 <div class="image-grid">
 
-![TODO](my-2026-year-in-review-1.jpg)
+![Steak in the pan](my-2026-year-in-review-1.jpg)
+![WoW Burning Crusade Classic Anniversary Edition](my-2026-year-in-review-56.jpg)
+![Bagel sandwiches](my-2026-year-in-review-57.jpg)
+![Pelicans by the water](my-2026-year-in-review-58.jpg)
+![Union Jack and Saltire flags on a street in Edinburgh](my-2026-year-in-review-59.jpg)
+![Afternoon tea](my-2026-year-in-review-60.jpg)
+![Autumn in Edinburgh](my-2026-year-in-review-61.jpg)
+![Signed up for Hyrox Helsinki on January 1st](my-2026-year-in-review-62.jpg)
+![Frost patterns on the window](my-2026-year-in-review-63.jpg)
+![Homemade jar experiments](my-2026-year-in-review-64.jpg)
+![Cacao, coconut milk and dates](my-2026-year-in-review-65.jpg)
+![Homemade chocolate mousse](my-2026-year-in-review-66.jpg)
+![Selfie with Anton](my-2026-year-in-review-67.jpg)
+![With Anton on a winter day out](my-2026-year-in-review-68.jpg)
+![Winter sunset through the trees](my-2026-year-in-review-69.jpg)
+![Sunshine mug](my-2026-year-in-review-70.jpg)
+![Moon over the winter forest](my-2026-year-in-review-71.jpg)
+![Homemade burrito in the pan](my-2026-year-in-review-72.jpg)
+![Full moon on a winter night](my-2026-year-in-review-73.jpg)
+![White tulips](my-2026-year-in-review-74.jpg)
+![Mandarins](my-2026-year-in-review-75.jpg)
+![Anton's 10th birthday balloon](my-2026-year-in-review-76.jpg)
+![CrossFit Nousu at night](my-2026-year-in-review-77.jpg)
+![Supplements and protein](my-2026-year-in-review-78.jpg)
+![Harry Potter book](my-2026-year-in-review-79.jpg)
+![Barbell on the gym floor](my-2026-year-in-review-80.jpg)
+![Lava lamp](my-2026-year-in-review-81.jpg)
+![Shopping bag with pebble print](my-2026-year-in-review-82.jpg)
+![A red rose](my-2026-year-in-review-83.jpg)
+![Maitorahka](my-2026-year-in-review-84.jpg)
+![Coffee with a heart](my-2026-year-in-review-85.jpg)
+![Eggs, rice and greens](my-2026-year-in-review-86.jpg)
+![Homemade moussaka](my-2026-year-in-review-87.jpg)
+![Chicken, rice and broccoli](my-2026-year-in-review-88.jpg)
+![Berry dessert](my-2026-year-in-review-89.jpg)
+![Avocado toast breakfast for the family](my-2026-year-in-review-90.jpg)
+![Gymnastics grips](my-2026-year-in-review-91.jpg)
+![Flower on the radiator](my-2026-year-in-review-92.jpg)
+![Ring muscle-up practice](my-2026-year-in-review-93.jpg)
+![Barbell overhead at the gym](my-2026-year-in-review-94.jpg)
+![New running shoes](my-2026-year-in-review-95.jpg)
+![Rash on the arm](my-2026-year-in-review-96.jpg)
+![New lifting shoes](my-2026-year-in-review-97.jpg)
+![Workout splits in chalk on the floor](my-2026-year-in-review-98.jpg)
+![Pink sky at sunset](my-2026-year-in-review-99.jpg)
+![Snake plant on the windowsill](my-2026-year-in-review-100.jpg)
+![Flowers at the market](my-2026-year-in-review-101.jpg)
+![My box at the gym](my-2026-year-in-review-102.jpg)
+![Torn hand from the gym](my-2026-year-in-review-103.jpg)
+![Stack of bumper plates](my-2026-year-in-review-104.jpg)
+![Selfie with Anton and the dumbbells](my-2026-year-in-review-105.jpg)
+![Easter eggs](my-2026-year-in-review-106.jpg)
+![Harry Potter and the Order of the Phoenix](my-2026-year-in-review-107.jpg)
+![Harry Potter and the Half-Blood Prince](my-2026-year-in-review-108.jpg)
+![Dumbbell and kettlebell](my-2026-year-in-review-109.jpg)
+![Chia pudding with raspberries](my-2026-year-in-review-110.jpg)
+![Orange sunset over the neighbourhood](my-2026-year-in-review-111.jpg)
+![Singularity Resonance YouTube channel](my-2026-year-in-review-112.jpg)
+![Pepper plant growing](my-2026-year-in-review-113.jpg)
+![Evening run around Lauttasaari - 10.31km](my-2026-year-in-review-114.jpg)
+![Snail in a jar](my-2026-year-in-review-115.jpg)
+![Battle ropes at Hyrox](my-2026-year-in-review-116.jpg)
+![Sunshine card at work](my-2026-year-in-review-117.jpg)
+![Eurovision 2026 - Bulgarian flag on stage](my-2026-year-in-review-118.jpg)
+![Flower on the radiator again](my-2026-year-in-review-119.jpg)
+![Pink clouds at sunset](my-2026-year-in-review-120.jpg)
+![Ice cream with Anton](my-2026-year-in-review-121.jpg)
+![In the hospital](my-2026-year-in-review-122.jpg)
+![Chalk heart on the asphalt](my-2026-year-in-review-123.jpg)
+![Sprouting sweet potato](my-2026-year-in-review-124.jpg)
+![Sweet potato and avocado plants](my-2026-year-in-review-125.jpg)
+![Pepper plants at home](my-2026-year-in-review-126.jpg)
+![Parked car from above](my-2026-year-in-review-127.jpg)
+![Anton, me and the dog](my-2026-year-in-review-128.jpg)
+![With mom in the park](my-2026-year-in-review-129.jpg)
+![Ancient Theatre of Plovdiv](my-2026-year-in-review-130.jpg)
+![Shopska salad](my-2026-year-in-review-131.jpg)
+![Clay pot dish](my-2026-year-in-review-132.jpg)
+![Hug from Anton](my-2026-year-in-review-133.jpg)
+![Swimming in the sea with Anton](my-2026-year-in-review-134.jpg)
+![Anton and a cat](my-2026-year-in-review-135.jpg)
+![White cat on a bench](my-2026-year-in-review-136.jpg)
+![Olive oil and vinegar at the restaurant](my-2026-year-in-review-137.jpg)
+![Mussels with lemon](my-2026-year-in-review-138.jpg)
+![Anton in his Bulgaria hat](my-2026-year-in-review-139.jpg)
+![Anton on the train](my-2026-year-in-review-140.jpg)
+![Gym selfie](my-2026-year-in-review-141.jpg)
+![Lightning over the trees](my-2026-year-in-review-142.jpg)
+![Anton reading in the bookstore](my-2026-year-in-review-143.jpg)
+![Together sign in Plovdiv](my-2026-year-in-review-144.jpg)
+![Anton and the dog on the sofa](my-2026-year-in-review-145.jpg)
+![Anton in his new sweatshirt](my-2026-year-in-review-146.jpg)
+![Mountain view](my-2026-year-in-review-147.jpg)
+![Selfie with Anton under the canopy](my-2026-year-in-review-148.jpg)
+![Anton by the Captain Petko Voivoda monument](my-2026-year-in-review-149.jpg)
+![Sunset over the street](my-2026-year-in-review-150.jpg)
+![Harry Potter and the Deathly Hallows](my-2026-year-in-review-151.jpg)
+![Twilight over the rooftops](my-2026-year-in-review-152.jpg)
+![Spit roast over the fire](my-2026-year-in-review-153.jpg)
+![Moon over the balcony](my-2026-year-in-review-154.jpg)
+![Anton on the bear statue at the airport](my-2026-year-in-review-155.jpg)
+![Plants on the table](my-2026-year-in-review-156.jpg)
+![Flower on the radiator at work](my-2026-year-in-review-157.jpg)
+![Car selfie](my-2026-year-in-review-158.jpg)
+![Red wooden house with sculptures](my-2026-year-in-review-159.jpg)
+![Hare in the grass](my-2026-year-in-review-160.jpg)
+![Workout scores in chalk](my-2026-year-in-review-161.jpg)
+![Fiery sunset from the balcony](my-2026-year-in-review-162.jpg)
+![Moon rising over the rocks](my-2026-year-in-review-163.jpg)
+![Info screen in the stairwell](my-2026-year-in-review-164.jpg)
+![Chia pudding with mango and raspberries](my-2026-year-in-review-165.jpg)
+![New ceiling lamp](my-2026-year-in-review-166.jpg)
+![Ice cream with dates](my-2026-year-in-review-167.jpg)
+![Salads with strawberries and halloumi](my-2026-year-in-review-168.jpg)
+![Oatmeal with raspberries](my-2026-year-in-review-169.jpg)
+![Summer cottage kitchen](my-2026-year-in-review-170.jpg)
+![Summer cottage porch](my-2026-year-in-review-171.jpg)
+![Lake view from the cottage](my-2026-year-in-review-172.jpg)
+![Clouds reflected in the lake](my-2026-year-in-review-173.jpg)
+![Loaded fries](my-2026-year-in-review-174.jpg)
+![Afternoon run around Länsi-Taasjärvi - 6.03km](my-2026-year-in-review-175.jpg)
+![Weigh-in](my-2026-year-in-review-176.jpg)
+![Pink sunset over the forest](my-2026-year-in-review-177.jpg)
+![Angel snow globe](my-2026-year-in-review-178.jpg)
+![Homemade sushi](my-2026-year-in-review-179.jpg)
+![Red pepper growing at home](my-2026-year-in-review-180.jpg)
+![Yellow pepper growing at home](my-2026-year-in-review-181.jpg)
+![Old building in central Helsinki](my-2026-year-in-review-182.jpg)
+![Mölkky in the park](my-2026-year-in-review-183.jpg)
+![A rose on the table](my-2026-year-in-review-184.jpg)
+![Shrimp in garlic butter](my-2026-year-in-review-185.jpg)
+![Sunset by the sea](my-2026-year-in-review-186.jpg)
+![Harry Potter and the Deathly Hallows - the final book](my-2026-year-in-review-187.jpg)
+![Finished the Harry Potter series with Anton](my-2026-year-in-review-188.jpg)
+![Salmon soup on the stove](my-2026-year-in-review-189.jpg)
+![Watermelon](my-2026-year-in-review-190.jpg)
+![Orange moon over the street](my-2026-year-in-review-191.jpg)
+![Red autumn leaves](my-2026-year-in-review-192.jpg)
+![New office corridor](my-2026-year-in-review-193.jpg)
+![Bowl of salmon soup](my-2026-year-in-review-194.jpg)
+![Second-hand bookshop](my-2026-year-in-review-195.jpg)
+![Autumn colours](my-2026-year-in-review-196.jpg)
+![Uspenski Cathedral at night](my-2026-year-in-review-197.jpg)
+![Moon over the harbour](my-2026-year-in-review-198.jpg)
+![Yellow autumn tree](my-2026-year-in-review-199.jpg)
+![Yes Theory book](my-2026-year-in-review-200.jpg)
+![Homemade card from Anton](my-2026-year-in-review-201.jpg)
+![Heart card from Anton](my-2026-year-in-review-202.jpg)
+![Daddy will always be my king mug](my-2026-year-in-review-203.jpg)
+![Arriving at Gatwick Airport](my-2026-year-in-review-204.jpg)
+![Bageling is happening](my-2026-year-in-review-205.jpg)
+![Fish and chips](my-2026-year-in-review-206.jpg)
+![Dinner out](my-2026-year-in-review-207.jpg)
+![Autumn river view](my-2026-year-in-review-208.jpg)
+![Parakeet in the park](my-2026-year-in-review-209.jpg)
+![Twisted old tree](my-2026-year-in-review-210.jpg)
+![Fresh mangosteen](my-2026-year-in-review-211.jpg)
+![Edinburgh Castle](my-2026-year-in-review-212.jpg)
+![Hedgehog habitat sign](my-2026-year-in-review-213.jpg)
+![Arthur's Seat](my-2026-year-in-review-214.jpg)
+![Dried flowers at the café](my-2026-year-in-review-215.jpg)
+![London and Edinburgh fridge magnets](my-2026-year-in-review-216.jpg)
+![Fixing the washing machine](my-2026-year-in-review-217.jpg)
+![Kitchen at home](my-2026-year-in-review-218.jpg)
 
 </div>
+
+TODO:
+This year has been about many chia puddings (pics), learning new things that fit well (pic of salmon soup), dropping things cause why not (TikTok quit in June),
+TODO:
+
+What a journey this has been... There's been laughter, there's been tears, there's been hope and despair. Many flavors of the life experience cocktail. And I'm grateful for all of it!
 
 Let's take a look at the goal list from last year.
 
@@ -95,9 +265,18 @@ I suppose we have a good mixture of accomplished items and ones I couldn't or ju
 
 Every year I write some notes every month as the months pass by with my current thoughts at the time and it helps greatly when writing these posts. It helps me reflect better and remember better specific moments and emotions. And even though this is not necessarily in chronological order, I roughly start from the beginning of the year. And the first few thoughts on my mind are "Sunshine", "Soullinking", "I'm exactly where I need to be"...
 
-#### <span id="#exactly-where-i-need-to-be" class="offset-top-nav">"I'm exactly where I need to be"</span>
+#### "I'm exactly where I need to be"
 
-It's an interesting feeling this - to be where you feel you should be. It's very powerful. You know how sometimes you can think of past events and be nostalgic? Or other times feel like "good riddance" that some moments are no longer part of your life? Perhaps this conviction that "I'm exactly where I'm supposed to be" is a third possibility. I noticed it during a "my inflection points situation" and I can't expand more on that unfortunately, but it made it obvious to me that I feel good about where and how I'm at. TODO: more
+It's an interesting feeling this - to be where you feel you should be. It's very powerful. You know how sometimes you can think of past events and be nostalgic? Or other times feel like "good riddance" that some moments are no longer a part of your life? Perhaps this conviction that "I'm exactly where I'm supposed to be" is a third possibility. I noticed it during a "my inflection points situation" and I can't expand more on that unfortunately, but it made it obvious to me that I feel good about where and how I'm at.
+
+This has trully been a year of learning. Trying hard to do better. With love from within. With a great desire for success. No regrets and living life on my own terms. Being **"unapologetically me"**. And always being positive and "glass half full" (more on that below).
+TODO: more
+
+#### "Delusion it into existance"
+
+This is an intersting one. For me it's a mixture of gratitude, beaming love outwards into the world, believing that good things are coming and all of that mixed with prayers and appreciation for God's support and guidance forward on the right path and thinking and expressing in positive language with glass half full mentality. More on that below. I don't have a recipe for it and I don't know the answers. And neither does that matter. But what matters is that the above works! I promise. I can expand a lot on it and there are a lot of little elements to it - maybe you will find something for yourself.
+
+TODO: more
 
 #### <span id="crossfit" class="offset-top-nav">🏋️‍♂️ CrossFit and training journey</span>
 
@@ -168,6 +347,7 @@ And this year I did a bunch of running in preparation for Hyrox and in my desire
 
 #### <span id="hyrox" class="offset-top-nav">🏃‍♂️💨 Hyrox</span>
 
+TODO: add photos of hyrox 2 as well
 <div class="image-grid">
 
 ![Hyrox Helsinki 2026 Men Pro start list](my-2026-year-in-review-10.jpg)
@@ -189,6 +369,21 @@ I noticed my runs were ok, nothing to write home about, but for me, 5:00, 5:30 p
 
 So obviously, this is not the end of it! I'm coming back and finishing the Men's Pro Hyrox sooner or later. In fact, during the summer I did a bunch of work on improving cardio capacity, calf strength, faster running, and work under fatigue. And, of course, my focus is still on CrossFit anyway, but to a large extent they supplement each other well. And as I'm writing this now, I just signed up for Hyrox Helsinki again now in December, but this time "for fun and giggles" in the Open division. I'm not trying to say it's gonna be piss easy, but of course a lot of the weights are scaled down, so I'd love to show up and finish it with a good time, ideally anything sub 1:15. I'll come update this post later after the race in 10 days :D
 
+[Edit: 20th December 2026}
+
+Here's a little perhaps not much expected little twist with its good and bad sides. I did Hyrox again! Just yesterday! But this time I did the Men's open weights instead of pro category and the start was in the morning, which was a lot more favorable than in the late evenging. And did I do better? Kind of. It's a complicated topic and question. Ok, ok, let's go over the main comparisons.
+
+**I finished the race this time**. BUT, I cramped again, in both calves at nearly the same time... After the lunges, in the beginning of that last run... I will need to work on this next year, I'm so determined and committed. I need to get to the bottom of this. Is it really just an electrolyte issue (I thought I had done a good job with that, but maybe not), or is it that my muscles fail in that way always after about 1 hour 20 minutes of workout... It happend in Tough Viking, it happened in Hyrox 1 and now again, like clockwork. I tried staying positive and mentaly strong, I tried thinking positively and dismissing the issue. Now I will say, I am not complaining, because despite this being such a bummer and so tough, I finished the race this time. My last run was 11 min, in comparison most other runs were between 4:45 and 5:30 on average. But regardless, my only thought when I got to the wall balls walking and limping was to not use any calves at all and see how it feels and try to do them and I was happy I was able to isolate the calves and the 6kg easy wall balls helped a lot for sure, so I just went for 50 unbroken lol and I could have done more, maybe even all, anyway. It felt good and I finished the race! I am happy!
+
+Maybe we can look at the splits for both races and compare side by side:
+
+<div class="image-grid">
+
+![Hyrox Helsinki May 2026 Men Pro splits - did not finish](my-2026-year-in-review-219.jpg)
+![Hyrox Helsinki December 2026 Open splits - finished in 47:36](my-2026-year-in-review-220.jpg)
+
+</div>
+
 TODO: update with new race outcome
 
 <div class="post-social-icon">
@@ -201,7 +396,7 @@ TODO: update with new race outcome
 
 </div>
 
-#### <span id="helsinki-midnight-run" class="offset-top-nav">Helsinki Midnight Run</span>
+#### <span id="helsinki-midnight-run" class="offset-top-nav">🌃 Helsinki Midnight Run</span>
 
 <div class="image-grid">
 
@@ -278,6 +473,8 @@ TODO:
 ![TODO](my-2026-year-in-review-7.jpg)
 
 </div>
+Love is powerful.
+Love is such a fundamental and important human feeling and a deep way to connect. This part of the post is very tricky. Depending on when I write this, it can come out in 1 of 10 (or more) different ways. Sometimes you could feel so nearly blindly in love that you forget all else and then this would come from 1 angle. I have definitely felt that this year. Other times you might be feeling a bit more strong and sober about it, while still loving and have a more practical approach and a way of desribing it all.
 
 ill eat pasta for you
 
@@ -291,18 +488,51 @@ TODO:
 
 </div>
 
-TODO:
+I'm grateful to have enjoyed a year of good health 🙏. Never taking that for granted. Ok, somehow with too much training I made into the hospital this year, oops, but I'm happy it all went well and honestly all in all my body is doing fine and I try to do the best for my body. I try to get enough rest and good recovery as always, sleep and nutrition are very important to me. My body weight has been fluctuating between 78-76-74-75 kilos. A goal of mine for next year is to perhaps get to and maintain around 78-80kg of bodyweight, and funnily enough, fats is what we need. I'm too lean and I need to increase a bit my fat percentage. I haven't done this on purpose, my metabolism is fast and that's how I've ended up being with training and how I eat, but I will try to improve and change that a bit next year.
+
+#### 11 years of no smoking and 4 years of no drinking
+
+Huge milestone for me is the above! One extra reason why it's so special, specifically the first part, is that this year finally I have as of now, officially been longer a non smoker vs being a smoker (in my adult life). Because prior to quitting I smoked for 11 years. I'm always going to be thankful and grateful I quit and honestly, if you are considering, here's my supportive energy coming your way to find the strength and quit and do it out of love for yourself <3 I believe in you!
+
+Sobriety is something that has also made me very happy and started as a joke but here I am now and I'm so happy. As it turns out you don't need alcohol to have fun in life, to share meaningful conversations and moments with friends and build connections, to enjoy yourself in various ways, to party, to be social, to travel, to be alone, to do anything really. Life is so much better without alcohol. I think there will be many years before society realizes that on a bigger scale and things change for the better (but they already are, just look at Gen Z's alcohol consumption levels, good job!). I'm not a hater of people who drink (responsibly), but I don't approve it and it's not for me, it's not my choice and I don't need it in my life. And you should always surround yourself with the energy you want and the vibes and life you are inspired to live. Simple as that.
+
+#### Shoulder injury :(
+
+Besides the rhabdo, I've had an unfortunate shoulder injury on September 21st. It's funny because all was going so well, days, weeks before that I had lifted my all time best PR in snatch of 90kg and then those pesky touch and go snatches with heavy weight, I got up to 75kg for tripples. But because it's TNG and a relatively new thing we are trying at the gym, I didn't have the focus and preparedness of a normal lift and on the 3rd catch my left shoulder collapsed down and heard the terrifying "hhhhrrrrtt" sound. I stopped immediatelly doing stuff but of course it was too late. Anyway, I'm grateful for everything then and since then, but it's been a long process. I haven't properlly snatched since then, I only tried finally handstand walking just a week or so ago (and I'm writing this in the end of December), I tried 2 RMUs and felt pressure in the left side. I've gone to what 3-4 physio sessions so far. And (I wish I could say I've done a better job at it) I've been doing physio exercisises on the regular. Things are improving, we are coming back, but it takes time to rebuild. BTW, BY NO MEANS THIS IS A COMPLAINT :D But I think at this point you get it - this is all about gratitude in the easy and the dark times and I mean it and I live by it <3 Trully and for real. I'm happy to be where I am and I'm happy I didn't have a bigger or worse injury. This is ok and I've been dealing with it fine. Initially it was very boring and a bit sad at the gym to only do sessions without much of the "fun" movements and activities which I enjoy a lot like handstand walks, ring muscle ups, etc. But we will come back and rebuild and honestly, this has been a big eye-opener and if I ever want to get to 100kg snatch I need to fix my imbalances between left and right side and shoulder and strengthen a lot of the smaller muscles in the shoulder area, and I'm excited about it and I'm on it!
+
+TODO: anything else to add more?
+
+#### <span id="always-half-full" class="offset-top-nav">🥛 Always glass half full!</span>
+
+I touched on this briefly above in the intro. "Always glass half full" is a beautiful mental model I love and it's all about positive expression. I'm not a manifesting guy, I don't understand it, I don't necessarily believe in it, but what I do know is that there's energy in us and around us and it does something. And when we are clean and come from a place of love and express that way, it helps us get the things we want trully.
+Let's make this a bit less abstract and a whole lot simpler. You have a situation which is suboptimal - you wanted to spend X amount of time doing something you liked but now you can't or that time was greatly reduced and of course naturally you are not stoked about it, but it's not something you can solve with creative problem solving. What do you do? How do you think about it? You can think and focus on what you no longer have - the time you lost; OR you can focus on what you DO HAVE - the time you still have. It may not sound like much, but I promise you this is everything! By focusing and expressing how grateful you are for what you still have, but not in a "fake appreciation" way, but really acknoledging it and trully meaning it you get into positive energy! Not only does this help dealing with tough moments but it does a lot towards bringing more positive changes your way.
+
+Another component of this is what I call "positive expression". This is also a very simple tool. Instead of stating the lack of something you state the existence of something. Again, using the example about hours to do something, let's say you were supposed to have 8 hours for something but now that's down to 4. Instead of focusing on the 4 hours you "lost", you focus with gratitude on the 4 hours you do have! With real appreciation for them. In a way, this is the living embodiment of the glass half full mentality. That's what it's all about. It's simple and anyone can do it. But perhaps the reason why I find it so fascinating and powerful is because such a small and simple change in thought process and way to express yourself, makes a drastic change in hapiness levels, especially if you really mean it and believe it and find contentment within.
+
+A truth that many of us know and understand well, but nevertheless is "easier said than done" is that there is point in resenting and dreading a situation. The quicker you make your peace with it and move forward happy and content the better. The more likely you are to channel your energy into what matters. And a bit more on energy - you may sometimes find yourself a bit lost or just putting too much energy and focus into something you should perhaps be putting less energy into. It's ok to recognize that and pull some of your energy back from that thing and give it back to yourself. I'm not going to give a practical example of this, but you will know the right situation when you're in it. Remeber to always be KIND to YOURSELF. Very important!
+
+I'm sorry if at this point this post becomes a bit too "preachy" and esoterric, however, my thoughts, my learnings, my discoveries, and that's what I want to share. In the hope that it helps even 1 other person deal with something difficult or just find new ways to a healthier and more balanced life, hence why I'm sharing my learnings and experiences.
+
+#### <span id="#" class="offset-top-nav">"Delusion it into existence"</span>
+
+Have you ever believed so deeply in something that you completely refused to see it not happening? Have you ever KNOWN SO HARD that something is meant to be? Convinced deeply it's gotta come to pass?
+
+TODO: write more
+
+#### <span id="human-in-the-age-of-ai" class="offset-top-nav">🤖 Being human in the age of AI</span>
+
+The importance of remaining human and being human in the age of AI is something I've been thinking about a lot this year. It's impossible to ignore the changes in our lives and neither should we.
+
+TODO: write more
 
 TODO: ORGANIZED ORDER OF TOPICS UP TO HERE
+
+ON BEING PRESENT and the importance of that (own section or include in existing?)
 
 RANDOM TOPICS:
 
 - Finnish weather this year from march to today!
 - social media and georgi's stories (on and off IG)
-
-#### <span id="#" class="offset-top-nav">"Delusion it into existence"</span>
-
-#### <span id="#" class="offset-top-nav">The importance of remaining human and being human in the age of AI</span>
 
 #### <span id="#" class="offset-top-nav">"I meant well, but I lost myself"</span>
 
@@ -344,9 +574,14 @@ TODO: TOPIC: "Never let the old man in"
 
 ### ⬜ Goals for 2027:
 
-reading every night before bed (good goal and habit for 2027)
+- TODO:
+- read 5 books in 2027
+- workout and improve the calves cramp issues
+- get to and maintain 78-80kg body weight
 
-- TODO
+TODO: about the goal list
+
+In conclusion. Hmmm. Roller coaster of a year, my positive and happy self want to say mostly in a good way! But when I close my eyes and think about it, what was it about? What's the title of 2026? How does it get stored in my heart and soul? A year of deep love, a year of transformation and ... torment, definitely a year of feelings. A year of progress? In what direction? I am reminded that progress is not always linear. You know, I am happy! And I am grateful! I appreciate the gift of life and the ability to live through and experience the things I did in this year. Was it always easy? ABSOLUTELY NOT! In fact, there were some of the biggest hardships and difficulties of my life so far in this year and just a handful of people know most all I've been through. Is this complaining? ABSOLUTELY NOT! I know why I'm here and why I went through what I went through. How are things going to be going forward? I have no clue, time will tell, but I will pray and hope for God's guidance and live my life "on my terms", with gratitude and positivity and beaming love into the world as much as I can. I choose so!
 
 TODO: Closing thoughts.
 
@@ -359,3 +594,14 @@ TODO: check on my tiktok account somehow when/what videos I posted and how to us
 TODO: videos to take screenshots from (1 in hyrox, some in crossfit, ),
 
 TODO: Add images froms Hyrox 2!
+
+TODO: fix some weirdly sized images in the grid
+Todo: cut pictures from: lifting videos, video with parrot,
+
+The story of the turtle
+
+Georgi’s stories (full story)
+
+BLOG: progress in life is not always linear; sometimes it looks like this (spiral); also it's important to think of "progress" in life as a personal instance, not based on societal principles or other people's personal progression paths
+
+TODO: !! use my posts to start a new book - Years of Reflection and Lessons (come up with a good broad title and good format and use that to share good thoughts and chapters with the world)
