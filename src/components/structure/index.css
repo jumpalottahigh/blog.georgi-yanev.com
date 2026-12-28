@@ -1440,6 +1440,13 @@ button {
   max-width: 480px;
 }
 
+.blog-post-content .tts-reading {
+  background-color: rgba(1, 117, 216, 0.08);
+  border-radius: 4px;
+  box-shadow: 0 0 0 6px rgba(1, 117, 216, 0.08);
+  transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+
 .blog-post-content .post-social-icon {
   align-items: center;
   display: flex;

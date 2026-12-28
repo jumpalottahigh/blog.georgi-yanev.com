@@ -31,6 +31,42 @@ ogImage: './my-2026-year-in-review-69.jpg'
 
 ### <span id="overview" class="offset-top-nav">A Year of Transformation <br/> <em><small>...in short stories</small></em></span>
 
+<div class="song-link"><span class="song-link-title">🎵 <strong>That's All She Wrote</strong> · T.I., Eminem</span><span class="song-link-sources"><a href="https://open.spotify.com/track/6XAA7T9VHcqKQSzjmXAJ8o" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=NA-t-oZ53f0" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/6XAA7T9VHcqKQSzjmXAJ8o?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="That&#x27;s All She Wrote by T.I. and Eminem on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Four Quarters</strong> · PaceWon &amp; Mr. Green</span><span class="song-link-sources"><a href="https://open.spotify.com/track/5YcAudvGgLRI3CqWD2t9Pb" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=IbArMmmD0EM" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/5YcAudvGgLRI3CqWD2t9Pb?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Four Quarters by PaceWon &amp; Mr. Green on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Down On Me</strong> · Jeremih, 50 Cent</span><span class="song-link-sources"><a href="https://open.spotify.com/track/7seWbBQAm6wAxZTWXKeEED" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=_fbbxQKQdIc" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/7seWbBQAm6wAxZTWXKeEED?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Down On Me by Jeremih and 50 Cent on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Rhythm of the Rain</strong> · Kno, Tom Hardison, Tunji</span><span class="song-link-sources"><a href="https://open.spotify.com/track/1pdBKfM3BhrrO9H2Z4QJNR" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=3YD9ugdXj_E" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/1pdBKfM3BhrrO9H2Z4QJNR?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Rhythm of the Rain by Kno, Tom Hardison and Tunji on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>K.K.K.Y.</strong> · CunninLynguists</span><span class="song-link-sources"><a href="https://open.spotify.com/track/25Xq5vI9IM0QPttIJf9tF1" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=npSFbmmKImo" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/25Xq5vI9IM0QPttIJf9tF1?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="K.K.K.Y. by CunninLynguists on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Fire in Her Eyes</strong> · CunninLynguists, The Grouch, Eligh</span><span class="song-link-sources"><a href="https://open.spotify.com/track/72knWBsfX7k1CpG2K6DNfS" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=e7zWGdvP_p8" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/72knWBsfX7k1CpG2K6DNfS?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Fire in Her Eyes by CunninLynguists, The Grouch and Eligh on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>My Love</strong> · Justin Timberlake, T.I.</span><span class="song-link-sources"><a href="https://open.spotify.com/track/4NeOWqHmlrGRuBvsLJC9rL" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=xjpe7EGyiw8" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/4NeOWqHmlrGRuBvsLJC9rL?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="My Love by Justin Timberlake and T.I. on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Smokin' Love</strong> · Stick Figure, Collie Buddz</span><span class="song-link-sources"><a href="https://open.spotify.com/track/3D7cUXDEKLAFsoD10QRoiR" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=f31VXsoJbew" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/3D7cUXDEKLAFsoD10QRoiR?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Smokin&#x27; Love by Stick Figure and Collie Buddz on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Sunshine</strong> · Evil Ebenezer</span><span class="song-link-sources"><a href="https://open.spotify.com/track/5CSlIOlkQZt5qwlTBrEkYQ" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=2ma6yn646og" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/5CSlIOlkQZt5qwlTBrEkYQ?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Sunshine by Evil Ebenezer on Spotify"></iframe>
+
 This has been one of the most transformative years of my life, and it really wasn't all sunshine and rainbows. There were some pretty tough moments along the way, however, one thing I'm grateful for - the power of belief, God and whatever higher power may be that guides us forward and helps us when we need it most!
 
 But before I go any further, I need to create a beautiful soup of quotes, thoughts, sayings, mostly invented by me, mostly connected with what transpired this year.
@@ -39,37 +75,62 @@ _"Journey > Destination". "Delusion it into existence". "Always glass half full"
 
 Before we go too deep, and trust me, there are plenty of topics to expand on in depth this year, I'd like to point this out - the core me, the real me, that's still here and like the guiding light of a lighthouse, it should always keep me - me. The smiley, happy person, who believes that things will always work themselves out, everything will be ok, the one who trusts in the support of the universe and asks for guidance and support from up above, the one, who knows that "when you truly want something the entire universe conspires to help you" (yes, I did read The Alchemist by Paulu Coehlo this year again, for the first time in 20 years).
 
+[TODO: enhance with some events with son; add when we finished harry potter books]
+
 I'll throw in a super brief month by month overview of the year. January was all about "Sunshine" and "Soullinking". I embraced being "unapologetically me" and decided on no more "half measures" and I lived through some of the most interesting moments of my life. In the spirit of openness of my yearly blog posts and near full transparency, I can highlight moments but unfortunately I cannot disclose all of it. But I also cannot not mention some things here, because they had an insane impact on my life and if I don't mention them it would be like pretending nothing happened which goes against my core values of writing these posts. One thing I realised in January was that **"I'm EXACTLY where I need to be"** in life. That was a very powerful discovery and I noticed and felt it with great conviction. Very interesting! Maybe, if you'd like to understand better what I mean by it, imagine this - you think about moments from your past and you don't feel nostalgia or remorse, or anything really, but gratefulness that those moments are a part of your past, but you don't wish them to be here now; you are very happy with EXACTLY WHERE YOU ARE. That's the feeling I am describing and what I felt strongly in January. Oh yeah, and I signed up for Hyrox in May! Heck yeah!
+
+![Winter sunset through the trees](my-2026-year-in-review-69.jpg)
 
 In February I started leaning strongly into my [TODO: link to section] **"Always glass half full"** mentality. In general I'm a pretty positive person, I'd like to think that "life has a way of working itself out" and at the same time it's not like I sit idle and just wait for things to resolve themselves. On the contrary, I'm pro-active by nature, I like planning and being ahead of things to come, but at the same time "letting go" of some control (which we may not really have in reality) over some events, it's a good thing. [TODO: link to section]**"Living life not in resistance with itself"**. Oh boy, is there gonna be a lot of quotes here in this blog post this year 😅. Here's one more from February, but this is not mine; this is what Clint Eastwood said to Morgan Freeman: [TODO: link to section] **"Never let the old man in"**. God, I love this and it resonates so hard! In February among other amazing events, it was also Anton's 10th birthday <3 and my first CrossFit competition and I also had a 85kg snatch PR!
 
-March was tough! There were a few pretty devastating events, feeling like there's no way out, with hands tied an choiceless. It was very rough. I prayed and hoped for the best and gave it my all - just beaming out love and sending out love into the universe and being grateful and hoping for guidance from God. Other highlights were the CrossFit open - I was for the first time a part of the "Friday night lights" at our gym and so so so HONORED to do it <3. The vibe was insane, all the people cheering and honestly, it was a great event for me with a lot of my strengths - pull ups, c2b and ring muscle ups. Not only did I have a lot of fun, but also I redid the event on the morning after increasing my RMU score from 8 to 9 LOL. That was fun and very unplanned but I was iinespired. Oops, typo ;) What I would then call IE (The Iines Effect).
-In March I started running (both alone and with company [TODO: just ask Iines once to double check, but in this example, i cant use her name? she doesnt want?]). The weather was good, it was 7 degrees and ok to run, I was excited to improve my engine before Hyrox. I also got a 1 month subscription to OCR factory and went there a few times with Anton and alone to train more Hyroxy stuff. But despite some fun and amazing days, 24th of March and 31st of March were devastating and very difficult 💔. I decided on my "no living in constructs" statement, that "unfortunatelly love alone is not enough", and that "life's too short to not live it on your own terms". I was habit stacking improvements in my life in a few areas, including going to sleep a bit earlier than previously and started having consistently chia puddings in the mornings which have been amazing and I have been having them basically the entire year!
+![Berry dessert](my-2026-year-in-review-89.jpg)
 
-April I can only explain by the word HOPE, Come Back...
+March was tough! There were a few pretty devastating events, feeling like there's no way out, with hands tied and choiceless. It was very rough. I prayed and hoped for the best and gave it my all - just beaming out love and sending out love into the universe and being grateful and hoping for guidance from God. Other highlights were the CrossFit open - I was for the first time a part of the "Friday night lights" at our gym and so so so HONORED to do it <3. The vibe was insane, all the people cheering and honestly, it was a great event for me with a lot of my strengths - pull ups, c2b and ring muscle ups. Not only did I have a lot of fun, but also I redid the event on the morning after increasing my RMU score from 8 to 9 LOL. That was fun and very unplanned but I was iinespired. Oops, typo ;) What I would then call IE (The Iines Effect).
+In March I started running (both alone and with company [TODO: just ask Iines once to double check, but in this example, i cant use her name? she doesnt want?]). The weather was good, it was 7 degrees and ok to run, I was excited to improve my engine before Hyrox. I also got a 1 month subscription to OCR factory and went there a few times with Anton and alone to train more Hyroxy stuff. But despite some fun and amazing days, 24th of March and 31st of March were devastating and very difficult 💔. I decided on my "no living in constructs" statement, and that "life's too short to not live it on your own terms". I was habit stacking improvements in my life in a few areas, including going to sleep a bit earlier than previously and started having consistently chia puddings in the mornings which have been amazing and I have been having them basically the entire year!
 
-TODO:
-January: Sunshine & Soullinking
-February: New beginnings
-March: Paradise & Hell. Heartbroken
-April: Hope, spring, revival
-May: A new journey begins
-June: Deep feelings
-July: Summer adventures
-August: Challenges & opportunities
-September: Settling in. Calmness
-October: Rough seas & good times
-November: Travels and lovely adventures
-December: ?
+![Pink sky at sunset](my-2026-year-in-review-99.jpg)
 
-TODO:
+April I can only explain by the word HOPE, Come Back... In stark contrast April was an amazing month and put a start to new beginnings with some of the same convictions. The time was ticking and the final prep for Hyrox was being done and it felt good! Social activities with friends and at work and the weather getting warmer as we get into the real spring. Reading more Harry Potter books with Anton. Starting a new YouTube channel.
 
-Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna do the gallery by month?)
+![Stack of bumper plates](my-2026-year-in-review-104.jpg)
+
+May was sports month! Hyrox on the 9th, Spring Throwdown on the 22nd, those were the main focus. With some other very important dates and moments in between. Hyrox was ok, men pro weights were ok, but my old nemesis the calf cramps got me and prevented me from finishing the last run and the wall balls. Bummer. Spring Throwdown was super fun and I had strong events and some weaker ones. I'm happy I was challenged relatively well accross the board. Well, of course if there were HSW or RMU or BMU I'd have done better on those movements but it's ok. And somehow I found myself in the hospital at the very end of the month. Rhabdo. I'm fortunate it was all ok and the doctors were amazing and I had a very speedy recovery but more on that in a lot more detail below.
+
+![Battle ropes at Hyrox](my-2026-year-in-review-116.jpg)
+
+In June it was time for the annual (as of the past 3 years) Bulgarian trip! This year we went down to 3 week from 5 weeks the previous year but there were a couple of reasons that made this trip super special <3 And my parents were going to be in Bulgaria for the first time in many, MANY years. It was fun, it was a vibe, a lot of things went down as I hoped and a lot of things happened in ways that surprised me beyond my bravest dreams. Very fun time, very important and special time and I'll always cherish it <3
+
+![Anton, me and the dog](my-2026-year-in-review-128.jpg)
+
+July was Finnish vacation and travel month. Kind of. I went to a few places, far and close in Finland, that I had never been to before. Excploring in the sun with a smile on the face and in great company, what more would you need.
+
+![Summer cottage porch](my-2026-year-in-review-171.jpg)
+
+August was a good continuation of July with a life coming back to the more regular everyday routine slow and steady. I attempted some interesting culinary feats and it sparked a big interest in me. I read some books.
+
+![A rose on the table](my-2026-year-in-review-184.jpg)
+
+I keep things short in this section as there will be dedicated sections on a lot of topics below, so still breezing through the months; September was warm and loving. The weather was nice, the air was pleasant, the MOON was the most beautiful I've ever seen and taken a picture of. And some events in the end of that month made me feel very happy and fulfilled, despite feeling a bit sad too because of my shoulder injury on the 21st. And still, I ran my best Cooper test, I ran my fastest 10k in Helsinki Midnight Run, I had my clean PR and my snatch PR. Spectacular month!
+
+![Orange moon over the street](my-2026-year-in-review-191.jpg)
+
+October was in many ways about dealing with challenges and adjusting accordingly. Shoulder injury, physio, "boring" exercises at the gym, but still grateful I can move and have workouts. Lot's of good food and rest, and many days together. Banks and apartment moving prep.
+
+![Uspenski Cathedral at night](my-2026-year-in-review-197.jpg)
+
+And a bit more of the above in November, but also a super lovely trip to London and Edinburgh! First time in Scotland, a bit of sun in both places, lot's of bingo cards ticked off and completed, smiles and enjoying what life has to offer.
+
+![Edinburgh Castle](my-2026-year-in-review-212.jpg)
+
+Finally December, still unfolding, has not been without some difficulties and new adjustments, among happy moments. There's been so of the greatest highs and some unfortunate lows. There's been questions. In the end, it might take a bit of time, but with the move completed, home is where the heart is; Any place can be made to feel like home and after a while you can adjust. Is it my final, perfect destination where I wanted to move? Absolutely not. Is it a stepping stone to where I want to go? Absolutely yes!
+
+![Fixing the washing machine](my-2026-year-in-review-217.jpg)
+
+Here's the mandatory mood setting picture gallery:
 
 <div class="image-grid">
 
 ![Steak in the pan](my-2026-year-in-review-1.jpg)
-![WoW Burning Crusade Classic Anniversary Edition](my-2026-year-in-review-56.jpg)
 ![Bagel sandwiches](my-2026-year-in-review-57.jpg)
 ![Pelicans by the water](my-2026-year-in-review-58.jpg)
 ![Union Jack and Saltire flags on a street in Edinburgh](my-2026-year-in-review-59.jpg)
@@ -82,7 +143,6 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 ![Homemade chocolate mousse](my-2026-year-in-review-66.jpg)
 ![Selfie with Anton](my-2026-year-in-review-67.jpg)
 ![With Anton on a winter day out](my-2026-year-in-review-68.jpg)
-![Winter sunset through the trees](my-2026-year-in-review-69.jpg)
 ![Sunshine mug](my-2026-year-in-review-70.jpg)
 ![Moon over the winter forest](my-2026-year-in-review-71.jpg)
 ![Homemade burrito in the pan](my-2026-year-in-review-72.jpg)
@@ -102,7 +162,6 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 ![Eggs, rice and greens](my-2026-year-in-review-86.jpg)
 ![Homemade moussaka](my-2026-year-in-review-87.jpg)
 ![Chicken, rice and broccoli](my-2026-year-in-review-88.jpg)
-![Berry dessert](my-2026-year-in-review-89.jpg)
 ![Avocado toast breakfast for the family](my-2026-year-in-review-90.jpg)
 ![Gymnastics grips](my-2026-year-in-review-91.jpg)
 ![Flower on the radiator](my-2026-year-in-review-92.jpg)
@@ -112,12 +171,10 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 ![Rash on the arm](my-2026-year-in-review-96.jpg)
 ![New lifting shoes](my-2026-year-in-review-97.jpg)
 ![Workout splits in chalk on the floor](my-2026-year-in-review-98.jpg)
-![Pink sky at sunset](my-2026-year-in-review-99.jpg)
 ![Snake plant on the windowsill](my-2026-year-in-review-100.jpg)
 ![Flowers at the market](my-2026-year-in-review-101.jpg)
 ![My box at the gym](my-2026-year-in-review-102.jpg)
 ![Torn hand from the gym](my-2026-year-in-review-103.jpg)
-![Stack of bumper plates](my-2026-year-in-review-104.jpg)
 ![Selfie with Anton and the dumbbells](my-2026-year-in-review-105.jpg)
 ![Easter eggs](my-2026-year-in-review-106.jpg)
 ![Harry Potter and the Order of the Phoenix](my-2026-year-in-review-107.jpg)
@@ -129,7 +186,6 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 ![Pepper plant growing](my-2026-year-in-review-113.jpg)
 ![Evening run around Lauttasaari - 10.31km](my-2026-year-in-review-114.jpg)
 ![Snail in a jar](my-2026-year-in-review-115.jpg)
-![Battle ropes at Hyrox](my-2026-year-in-review-116.jpg)
 ![Sunshine card at work](my-2026-year-in-review-117.jpg)
 ![Eurovision 2026 - Bulgarian flag on stage](my-2026-year-in-review-118.jpg)
 ![Flower on the radiator again](my-2026-year-in-review-119.jpg)
@@ -141,7 +197,6 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 ![Sweet potato and avocado plants](my-2026-year-in-review-125.jpg)
 ![Pepper plants at home](my-2026-year-in-review-126.jpg)
 ![Parked car from above](my-2026-year-in-review-127.jpg)
-![Anton, me and the dog](my-2026-year-in-review-128.jpg)
 ![With mom in the park](my-2026-year-in-review-129.jpg)
 ![Ancient Theatre of Plovdiv](my-2026-year-in-review-130.jpg)
 ![Shopska salad](my-2026-year-in-review-131.jpg)
@@ -184,7 +239,6 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 ![Salads with strawberries and halloumi](my-2026-year-in-review-168.jpg)
 ![Oatmeal with raspberries](my-2026-year-in-review-169.jpg)
 ![Summer cottage kitchen](my-2026-year-in-review-170.jpg)
-![Summer cottage porch](my-2026-year-in-review-171.jpg)
 ![Lake view from the cottage](my-2026-year-in-review-172.jpg)
 ![Clouds reflected in the lake](my-2026-year-in-review-173.jpg)
 ![Loaded fries](my-2026-year-in-review-174.jpg)
@@ -197,20 +251,17 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 ![Yellow pepper growing at home](my-2026-year-in-review-181.jpg)
 ![Old building in central Helsinki](my-2026-year-in-review-182.jpg)
 ![Mölkky in the park](my-2026-year-in-review-183.jpg)
-![A rose on the table](my-2026-year-in-review-184.jpg)
 ![Shrimp in garlic butter](my-2026-year-in-review-185.jpg)
 ![Sunset by the sea](my-2026-year-in-review-186.jpg)
 ![Harry Potter and the Deathly Hallows - the final book](my-2026-year-in-review-187.jpg)
 ![Finished the Harry Potter series with Anton](my-2026-year-in-review-188.jpg)
 ![Salmon soup on the stove](my-2026-year-in-review-189.jpg)
 ![Watermelon](my-2026-year-in-review-190.jpg)
-![Orange moon over the street](my-2026-year-in-review-191.jpg)
 ![Red autumn leaves](my-2026-year-in-review-192.jpg)
 ![New office corridor](my-2026-year-in-review-193.jpg)
 ![Bowl of salmon soup](my-2026-year-in-review-194.jpg)
 ![Second-hand bookshop](my-2026-year-in-review-195.jpg)
 ![Autumn colours](my-2026-year-in-review-196.jpg)
-![Uspenski Cathedral at night](my-2026-year-in-review-197.jpg)
 ![Moon over the harbour](my-2026-year-in-review-198.jpg)
 ![Yellow autumn tree](my-2026-year-in-review-199.jpg)
 ![Yes Theory book](my-2026-year-in-review-200.jpg)
@@ -225,20 +276,15 @@ Here's the mandatory mood setting picture gallery: (TODO: or consider if i wanna
 ![Parakeet in the park](my-2026-year-in-review-209.jpg)
 ![Twisted old tree](my-2026-year-in-review-210.jpg)
 ![Fresh mangosteen](my-2026-year-in-review-211.jpg)
-![Edinburgh Castle](my-2026-year-in-review-212.jpg)
 ![Hedgehog habitat sign](my-2026-year-in-review-213.jpg)
 ![Arthur's Seat](my-2026-year-in-review-214.jpg)
 ![Dried flowers at the café](my-2026-year-in-review-215.jpg)
 ![London and Edinburgh fridge magnets](my-2026-year-in-review-216.jpg)
-![Fixing the washing machine](my-2026-year-in-review-217.jpg)
 ![Kitchen at home](my-2026-year-in-review-218.jpg)
 
 </div>
 
-TODO:
-This year has been about many chia puddings (pics), learning new things that fit well (pic of salmon soup), dropping things cause why not (TikTok quit in June),
-TODO:
-
+This year has been about many chia puddings, learning new things that fit well (salmon soup), dropping things cause why not (TikTok quit in June).
 What a journey this has been... There's been laughter, there's been tears, there's been hope and despair. Many flavors of the life experience cocktail. And I'm grateful for all of it!
 
 Let's take a look at the goal list from last year.
@@ -259,24 +305,21 @@ Let's take a look at the goal list from last year.
 - <span class="highlight-success">📷 Complete Georgi's Stories on IG</span>
 - <span class="highlight-danger">🎥 Make content</span>
 
-I suppose we have a good mixture of accomplished items and ones I couldn't or just didn't do. As always, can't win 'em all! Briefly going over everything. Bulgarian trip with my son, yes we did that and it was amazing, and trully special and different this year, especially the first week <3. Book writing - nope. I just simply did not get into it. Plain and simple. I did run Helsinki Midnight Run for the 3rd time and I did prep for it, it was goood, more on this below. I also did do Hyrox! Or kind of :) I did not manage to do Murph this year which makes me sad, cause it's the first year since I started CrossFit that I'm missing Murph, but unfortunately I was in the hospital and there was no way I could do it... I did manage to participate in not 1 but 2 CrossFit competitions and I'm so happy I did it! I also managed to spend a good amount of quality time with communities and friends and family! High priority for me and I love that! I did not go on a training vacation. Anton's CrossFit got cancelled which is a bit unfortunate :( I did manage to smile and have fun and really be my positive self with my glass half full approach to life. Big fan of that! I did learn 1 magic trick in the beginning of the year, I have probably forgotten it by now. I also manage to wrap up the full year of "Georgi's stories". It's been a very interesting ride with a bunch of thoughts coming up from it, I'll expand more on this below. And did I make content? Not really. I did record the same video twice, I did collect a lot of B roll and have a general idea and even posted an article on this blog about my CrossFit journey and still... I don't count that as a real content making. I still want to do something, but I need to find my way (and stop procrastinating).
+I suppose we have a good mixture of accomplished items and ones I couldn't or just didn't do. As always - "can't win 'em all"! Briefly going over everything. Bulgarian trip with my son, yes we did that and it was amazing, and trully special and different this year, especially the first week <3. Book writing - nope. I just simply did not get into it. Plain and simple. I did run Helsinki Midnight Run for the 3rd time and I did prep for it, it was goood, more on this below. I also did do Hyrox! Or kind of :) I did not manage to do Murph this year which makes me sad, cause it's the first year since I started CrossFit that I'm missing Murph, but unfortunately I was in the hospital and there was no way I could do it... I did manage to participate in not 1 but 2 CrossFit competitions and I'm so happy I did it! I also managed to spend a good amount of quality time with communities and friends and family! High priority for me and I love that! I did not go on a training vacation. Anton's CrossFit got cancelled which is a bit unfortunate :( I did manage to smile and have fun and really be my positive self with my glass half full approach to life. Big fan of that! I did learn 1 magic trick in the beginning of the year, I have probably forgotten it by now. I also managed to wrap up the full year of "Georgi's stories". It's been a very interesting ride with a bunch of thoughts coming up from it, I'll expand more on this below. And did I make content? Not really. I did record the same video twice, I did collect a lot of B roll and have a general idea and even posted an article on this blog about my CrossFit journey and still... I don't count that as a real content making. I still want to do something, but I need to find my way (and stop procrastinating).
 
 ### 2️⃣0️⃣2️⃣6️⃣
 
-Every year I write some notes every month as the months pass by with my current thoughts at the time and it helps greatly when writing these posts. It helps me reflect better and remember better specific moments and emotions. And even though this is not necessarily in chronological order, I roughly start from the beginning of the year. And the first few thoughts on my mind are "Sunshine", "Soullinking", "I'm exactly where I need to be"...
+Every year I write some notes every month as the months pass by with my current thoughts at the time and it helps greatly when writing these posts. It helps me reflect better and better remember specific moments and emotions. And even though this is not necessarily in chronological order, I roughly start from the beginning of the year. And the first few thoughts on my mind are "Sunshine", "Soullinking", "I'm exactly where I need to be"...
 
 #### "I'm exactly where I need to be"
 
 It's an interesting feeling this - to be where you feel you should be. It's very powerful. You know how sometimes you can think of past events and be nostalgic? Or other times feel like "good riddance" that some moments are no longer a part of your life? Perhaps this conviction that "I'm exactly where I'm supposed to be" is a third possibility. I noticed it during a "my inflection points situation" and I can't expand more on that unfortunately, but it made it obvious to me that I feel good about where and how I'm at.
 
 This has trully been a year of learning. Trying hard to do better. With love from within. With a great desire for success. No regrets and living life on my own terms. Being **"unapologetically me"**. And always being positive and "glass half full" (more on that below).
-TODO: more
 
 #### "Delusion it into existance"
 
-This is an intersting one. For me it's a mixture of gratitude, beaming love outwards into the world, believing that good things are coming and all of that mixed with prayers and appreciation for God's support and guidance forward on the right path and thinking and expressing in positive language with glass half full mentality. More on that below. I don't have a recipe for it and I don't know the answers. And neither does that matter. But what matters is that the above works! I promise. I can expand a lot on it and there are a lot of little elements to it - maybe you will find something for yourself.
-
-TODO: more
+This is an intersting one. For me it's a mixture of gratitude, beaming love outwards into the world, believing that good things are coming and all of that mixed with prayers and appreciation for God's support and guidance forward on the right path and thinking and expressing in positive language with glass half full mentality. More on that below. I don't have a recipe for it and I don't know the answers. And neither does that matter. But what matters is that the above works! I promise. I can expand a lot on it and there are a lot of little elements to it - maybe you will find something for yourself...
 
 #### <span id="crossfit" class="offset-top-nav">🏋️‍♂️ CrossFit and training journey</span>
 
@@ -305,7 +348,7 @@ TODO: more
 
 </div>
 
-This year, sports-wise started VERY strong and I was very inspired, both naturally and because of IE. I signed up on the 1st of January for Hyrox in Helsinki in May! Training and lifting was going great, and I think I also signed up already in December 2025 for my first CrossFit competition in February 2026!
+This year, sports-wise started VERY strong and I was very inspired, both naturally and because of the IE. I signed up on the 1st of January for Hyrox in Helsinki in May! Training and lifting was going great, and I think I also signed up already in December 2025 for my first CrossFit competition in February 2026!
 
 ##### Nousu Games
 
@@ -315,10 +358,16 @@ In the end, a lot of fun times, a great experience and lot's of lessons learnt t
 
 ##### CrossFit Open 2026
 
-TODO:
+The open went well! It's always a vibe at the gym, watching the Friday night lights where some of our athletes perform the open workouts, and then we do it on the Saturday morning. I even got to participate in the friday night lights myself this year, which was very humbling and absolutely amazing! My favorite part was that the workout ended up begin good for me, or somewhat, the overhead carry walking lunges were not my favorite, but the pull ups, c2b, ring musle ups, absolutely were <3 I did it and finished with 8 RMU which was decent. I re-did the event randomly and casually the morning after and ended with with 9 RMU instead as final score.
+
+TODO: pictures from event
+TODO: video from tiktok
 
 ##### Spring Throwdown
 
+I once again found myself looking forward to this comp and going there with a good vibe and ready to have fun! It would appear it's rather contagious to go to competitions. Things were very well organized, it felt as if I was on "home turf" because the event was organized by some of our gym owners and there were a LOT of volunteers from our gym too helping out <3.
+
+[TODO: FIRST FINAL EDIT: UP TO HERE]
 TODO:
 
 ##### Murph
@@ -460,6 +509,12 @@ It was very nice to soon go back home! I was excited and it felt good!
 
 </div>
 
+The Bulgaria trip this year changed my life! It was a moment, well days full of moments, that I had been looking very much forward to that came to be. And what came to be I can never express in words; It was some of the happiest moments of my life! I would need to keep the details to myself, but I can just say that it was wholesome moments in good company.
+
+There was differences compared to previous Bulgarian trips from recent years - this year, for the first time ever my parents were actually back home in Bulgaria! Not in Cyprus as many years in the past. So, the appartment was full of people <3. My sister and her husband were of course also in Plovdiv so we met them and spent time with them.
+
+Spending time in Plovdiv, my hometown is always a vibe! Going to the top of the hill is very mandatory! This year I got to do it in an extra special way!
+
 TODO:
 
 #### <span id="love" class="offset-top-nav">❤️ Love</span>
@@ -525,6 +580,9 @@ The importance of remaining human and being human in the age of AI is something 
 
 TODO: write more
 
+BONUS: London and Edinburgh
+Georgi's stories section
+
 TODO: ORGANIZED ORDER OF TOPICS UP TO HERE
 
 ON BEING PRESENT and the importance of that (own section or include in existing?)
@@ -585,6 +643,8 @@ In conclusion. Hmmm. Roller coaster of a year, my positive and happy self want t
 
 TODO: Closing thoughts.
 
+TODO: to all the peopole around me i value so much! social aspect, i havent focused on much but i appreciate tremendoursly
+
 TODO: ask Iines, but search for her name and re-write sections if she wants me to
 
 TODO: BONUS: - interactive section for some ways of the reader to interact, send messages button to IG, or smth else fun
@@ -605,3 +665,7 @@ Georgi’s stories (full story)
 BLOG: progress in life is not always linear; sometimes it looks like this (spiral); also it's important to think of "progress" in life as a personal instance, not based on societal principles or other people's personal progression paths
 
 TODO: !! use my posts to start a new book - Years of Reflection and Lessons (come up with a good broad title and good format and use that to share good thoughts and chapters with the world)
+
+TODO: create Mp3 to be listend to with chat gpt or smth
+
+UP TO SONG 37
