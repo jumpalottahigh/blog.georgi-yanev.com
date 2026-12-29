@@ -1,6 +1,6 @@
 ---
 path: '/learning/my-2026-year-in-review/'
-date: '2026-12-28'
+date: '2026-12-30'
 title: 'My 2026 year in review'
 author: 'Georgi Yanev'
 draft: false
@@ -21,51 +21,16 @@ ogImage: './my-2026-year-in-review-69.jpg'
 - [🏋️‍♂️ CrossFit and training journey](#crossfit)
 - [🏃‍♂️💨 Hyrox](#hyrox)
 - [🌃 Helsinki Midnight Run 2026](#helsinki-midnight-run)
-- [🏥 Rhabdomyolysis](#rhabdo)
+- [🩺 Rhabdomyolysis](#rhabdo)
 - [🇧🇬 Bulgaria trip](#bg)
 - [❤️ Love](#love)
 - [🏥 Health and wellbeing](#health-and-wellbeing)
 - [🥛 Always glass half full!](#always-half-full)
 - [🤖 Being human in the age of AI](#human-in-the-age-of-ai)
+- [📺 Georgi's stories](#georgi-stories)
 - [⬜ Goals for 2027](#goals)
 
 ### <span id="overview" class="offset-top-nav">A Year of Transformation <br/> <em><small>...in short stories</small></em></span>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>That's All She Wrote</strong> · T.I., Eminem</span><span class="song-link-sources"><a href="https://open.spotify.com/track/6XAA7T9VHcqKQSzjmXAJ8o" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=NA-t-oZ53f0" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/6XAA7T9VHcqKQSzjmXAJ8o?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="That&#x27;s All She Wrote by T.I. and Eminem on Spotify"></iframe>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>Four Quarters</strong> · PaceWon &amp; Mr. Green</span><span class="song-link-sources"><a href="https://open.spotify.com/track/5YcAudvGgLRI3CqWD2t9Pb" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=IbArMmmD0EM" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/5YcAudvGgLRI3CqWD2t9Pb?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Four Quarters by PaceWon &amp; Mr. Green on Spotify"></iframe>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>Down On Me</strong> · Jeremih, 50 Cent</span><span class="song-link-sources"><a href="https://open.spotify.com/track/7seWbBQAm6wAxZTWXKeEED" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=_fbbxQKQdIc" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/7seWbBQAm6wAxZTWXKeEED?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Down On Me by Jeremih and 50 Cent on Spotify"></iframe>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>Rhythm of the Rain</strong> · Kno, Tom Hardison, Tunji</span><span class="song-link-sources"><a href="https://open.spotify.com/track/1pdBKfM3BhrrO9H2Z4QJNR" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=3YD9ugdXj_E" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/1pdBKfM3BhrrO9H2Z4QJNR?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Rhythm of the Rain by Kno, Tom Hardison and Tunji on Spotify"></iframe>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>K.K.K.Y.</strong> · CunninLynguists</span><span class="song-link-sources"><a href="https://open.spotify.com/track/25Xq5vI9IM0QPttIJf9tF1" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=npSFbmmKImo" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/25Xq5vI9IM0QPttIJf9tF1?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="K.K.K.Y. by CunninLynguists on Spotify"></iframe>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>Fire in Her Eyes</strong> · CunninLynguists, The Grouch, Eligh</span><span class="song-link-sources"><a href="https://open.spotify.com/track/72knWBsfX7k1CpG2K6DNfS" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=e7zWGdvP_p8" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/72knWBsfX7k1CpG2K6DNfS?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Fire in Her Eyes by CunninLynguists, The Grouch and Eligh on Spotify"></iframe>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>My Love</strong> · Justin Timberlake, T.I.</span><span class="song-link-sources"><a href="https://open.spotify.com/track/4NeOWqHmlrGRuBvsLJC9rL" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=xjpe7EGyiw8" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/4NeOWqHmlrGRuBvsLJC9rL?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="My Love by Justin Timberlake and T.I. on Spotify"></iframe>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>Smokin' Love</strong> · Stick Figure, Collie Buddz</span><span class="song-link-sources"><a href="https://open.spotify.com/track/3D7cUXDEKLAFsoD10QRoiR" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=f31VXsoJbew" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/3D7cUXDEKLAFsoD10QRoiR?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Smokin&#x27; Love by Stick Figure and Collie Buddz on Spotify"></iframe>
-
-<div class="song-link"><span class="song-link-title">🎵 <strong>Sunshine</strong> · Evil Ebenezer</span><span class="song-link-sources"><a href="https://open.spotify.com/track/5CSlIOlkQZt5qwlTBrEkYQ" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=2ma6yn646og" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
-
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/5CSlIOlkQZt5qwlTBrEkYQ?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Sunshine by Evil Ebenezer on Spotify"></iframe>
 
 This has been one of the most transformative years of my life, and it really wasn't all sunshine and rainbows. There were some pretty tough moments along the way, however, one thing I'm grateful for - the power of belief, God and whatever higher power may be that guides us forward and helps us when we need it most!
 
@@ -75,18 +40,16 @@ _"Journey > Destination". "Delusion it into existence". "Always glass half full"
 
 Before we go too deep, and trust me, there are plenty of topics to expand on in depth this year, I'd like to point this out - the core me, the real me, that's still here and like the guiding light of a lighthouse, it should always keep me - me. The smiley, happy person, who believes that things will always work themselves out, everything will be ok, the one who trusts in the support of the universe and asks for guidance and support from up above, the one, who knows that "when you truly want something the entire universe conspires to help you" (yes, I did read The Alchemist by Paulu Coehlo this year again, for the first time in 20 years).
 
-[TODO: enhance with some events with son; add when we finished harry potter books]
-
-I'll throw in a super brief month by month overview of the year. January was all about "Sunshine" and "Soullinking". I embraced being "unapologetically me" and decided on no more "half measures" and I lived through some of the most interesting moments of my life. In the spirit of openness of my yearly blog posts and near full transparency, I can highlight moments but unfortunately I cannot disclose all of it. But I also cannot not mention some things here, because they had an insane impact on my life and if I don't mention them it would be like pretending nothing happened which goes against my core values of writing these posts. One thing I realised in January was that **"I'm EXACTLY where I need to be"** in life. That was a very powerful discovery and I noticed and felt it with great conviction. Very interesting! Maybe, if you'd like to understand better what I mean by it, imagine this - you think about moments from your past and you don't feel nostalgia or remorse, or anything really, but gratefulness that those moments are a part of your past, but you don't wish them to be here now; you are very happy with EXACTLY WHERE YOU ARE. That's the feeling I am describing and what I felt strongly in January. Oh yeah, and I signed up for Hyrox in May! Heck yeah!
+I'll throw in a super brief month by month overview of the year. Normally I don't do that, but this year every month has had such a specific meaning and was connected to something very specific that I can't pretend it's not the case. However, I'll be omitting a lot of personal details for many reasons, while still attempting to preserve the essence of why I make these reflection posts. January was all about [TODO: ask] [REDACTED 3] [TODO: remove this :( :( :( "Sunshine" and "Soullinking"]. I embraced being "unapologetically me" and decided on no more "half measures" and I lived through some of the most interesting moments of my life. In the spirit of openness of my yearly blog posts and near full transparency, I can highlight moments but unfortunately I cannot disclose all of it. But I also cannot not mention some things here, because they had an insane impact on my life and if I don't mention them it would be like pretending nothing happened which goes against my core values of writing these posts. One thing I realised in January was that **"I'm EXACTLY where I need to be"** in life. That was a very powerful discovery and I noticed and felt it with great conviction. Very interesting! Maybe, if you'd like to understand better what I mean by it, imagine this - you think about moments from your past and you don't feel nostalgia or remorse, or anything really, but gratefulness that those moments are a part of your past, but you don't wish them to be here now; you are very happy with EXACTLY WHERE YOU ARE. That's the feeling I am describing and what I felt strongly in January. Oh yeah, and I signed up for Hyrox in May! Heck yeah!
 
 ![Winter sunset through the trees](my-2026-year-in-review-69.jpg)
 
-In February I started leaning strongly into my [TODO: link to section] **"Always glass half full"** mentality. In general I'm a pretty positive person, I'd like to think that "life has a way of working itself out" and at the same time it's not like I sit idle and just wait for things to resolve themselves. On the contrary, I'm pro-active by nature, I like planning and being ahead of things to come, but at the same time "letting go" of some control (which we may not really have in reality) over some events, it's a good thing. [TODO: link to section]**"Living life not in resistance with itself"**. Oh boy, is there gonna be a lot of quotes here in this blog post this year 😅. Here's one more from February, but this is not mine; this is what Clint Eastwood said to Morgan Freeman: [TODO: link to section] **"Never let the old man in"**. God, I love this and it resonates so hard! In February among other amazing events, it was also Anton's 10th birthday <3 and my first CrossFit competition and I also had a 85kg snatch PR!
+In February I started leaning strongly into my [**"Always glass half full"**](#always-half-full) mentality. In general I'm a pretty positive person, I'd like to think that "life has a way of working itself out" and at the same time it's not like I sit idle and just wait for things to resolve themselves. On the contrary, I'm pro-active by nature, I like planning and being ahead of things to come, but at the same time "letting go" of some control (which we may not really have in reality) over some events, it's a good thing. **"Living life not in resistance with itself"**. Oh boy, is there gonna be a lot of quotes here in this blog post this year 😅. Here's one more from February, but this is not mine; this is what Clint Eastwood said to Morgan Freeman: **"Never let the old man in"**. God, I love this and it resonates so hard! In February among other amazing events, it was also Anton's 10th birthday <3 and my first CrossFit competition and I also had a 85kg snatch PR!
 
 ![Berry dessert](my-2026-year-in-review-89.jpg)
 
-March was tough! There were a few pretty devastating events, feeling like there's no way out, with hands tied and choiceless. It was very rough. I prayed and hoped for the best and gave it my all - just beaming out love and sending out love into the universe and being grateful and hoping for guidance from God. Other highlights were the CrossFit open - I was for the first time a part of the "Friday night lights" at our gym and so so so HONORED to do it <3. The vibe was insane, all the people cheering and honestly, it was a great event for me with a lot of my strengths - pull ups, c2b and ring muscle ups. Not only did I have a lot of fun, but also I redid the event on the morning after increasing my RMU score from 8 to 9 LOL. That was fun and very unplanned but I was iinespired. Oops, typo ;) What I would then call IE (The Iines Effect).
-In March I started running (both alone and with company [TODO: just ask Iines once to double check, but in this example, i cant use her name? she doesnt want?]). The weather was good, it was 7 degrees and ok to run, I was excited to improve my engine before Hyrox. I also got a 1 month subscription to OCR factory and went there a few times with Anton and alone to train more Hyroxy stuff. But despite some fun and amazing days, 24th of March and 31st of March were devastating and very difficult 💔. I decided on my "no living in constructs" statement, and that "life's too short to not live it on your own terms". I was habit stacking improvements in my life in a few areas, including going to sleep a bit earlier than previously and started having consistently chia puddings in the mornings which have been amazing and I have been having them basically the entire year!
+March was tough! There were a few pretty devastating events, feeling like there's no way out, with hands tied and choiceless. It was very rough. I prayed and hoped for the best and gave it my all - just beaming out love and sending out love into the universe and being grateful and hoping for guidance from God. Other highlights were the CrossFit open - I was for the first time a part of the "Friday night lights" at our gym and so so so HONORED to do it <3. The vibe was insane, all the people cheering and honestly, it was a great event for me with a lot of my strengths - pull ups, c2b and ring muscle ups. Not only did I have a lot of fun, but also I redid the event on the morning after increasing my RMU score from 8 to 9 LOL. [TODO: ask] That was fun and very unplanned but I was iinespired. Oops, typo ;) What I would then call IE (The Iines Effect).
+In March I started running (both alone and with company [TODO: ask - but she doesnt want to be mentioned?]). The weather was good, it was 7 degrees and ok to run, I was excited to improve my engine before Hyrox. I also got a 1 month subscription to OCR factory and went there a few times with Anton and alone to train more Hyroxy stuff. But despite some fun and amazing days, 24th of March and 31st of March were devastating and very difficult 💔. I decided on my "no living in constructs" statement, and that "life's too short to not live it on your own terms". I was habit stacking improvements in my life in a few areas, including going to sleep a bit earlier than previously and started having consistently chia puddings in the mornings which have been amazing and I have been having them basically the entire year!
 
 ![Pink sky at sunset](my-2026-year-in-review-99.jpg)
 
@@ -122,20 +85,16 @@ And a bit more of the above in November, but also a super lovely trip to London 
 
 ![Edinburgh Castle](my-2026-year-in-review-212.jpg)
 
-Finally December, still unfolding, has not been without some difficulties and new adjustments, among happy moments. There's been so of the greatest highs and some unfortunate lows. There's been questions. In the end, it might take a bit of time, but with the move completed, home is where the heart is; Any place can be made to feel like home and after a while you can adjust. Is it my final, perfect destination where I wanted to move? Absolutely not. Is it a stepping stone to where I want to go? Absolutely yes!
+Finally December, still unfolding, has not been without some difficulties and new adjustments, among happy moments. There's been some of the greatest highs and some unfortunate lows. There's been questions. In the end, it might take a bit of time, but with the move completed, home is where the heart is; Any place can be made to feel like home and after a while you can adjust. Is it my final, perfect destination where I wanted to move? Absolutely not. Is it a stepping stone to where I want to go? Absolutely yes!
 
 ![Fixing the washing machine](my-2026-year-in-review-217.jpg)
+
+And so, so much more, there's been the "story of the turtle", reading and finishing the Harry Potter books with Anton <3, improving recycling skills, learning new cooking recipies, amazing time spent with friends, lot's of time at the gym, lot's of time in nature, some travels, plenty of decent weather, lovely rainy days cozy at home, a little bit of everything, just how I like it!
 
 Here's the mandatory mood setting picture gallery:
 
 <div class="image-grid">
 
-![Steak in the pan](my-2026-year-in-review-1.jpg)
-![Bagel sandwiches](my-2026-year-in-review-57.jpg)
-![Pelicans by the water](my-2026-year-in-review-58.jpg)
-![Union Jack and Saltire flags on a street in Edinburgh](my-2026-year-in-review-59.jpg)
-![Afternoon tea](my-2026-year-in-review-60.jpg)
-![Autumn in Edinburgh](my-2026-year-in-review-61.jpg)
 ![Signed up for Hyrox Helsinki on January 1st](my-2026-year-in-review-62.jpg)
 ![Frost patterns on the window](my-2026-year-in-review-63.jpg)
 ![Homemade jar experiments](my-2026-year-in-review-64.jpg)
@@ -143,6 +102,7 @@ Here's the mandatory mood setting picture gallery:
 ![Homemade chocolate mousse](my-2026-year-in-review-66.jpg)
 ![Selfie with Anton](my-2026-year-in-review-67.jpg)
 ![With Anton on a winter day out](my-2026-year-in-review-68.jpg)
+![Steak in the pan](my-2026-year-in-review-1.jpg)
 ![Sunshine mug](my-2026-year-in-review-70.jpg)
 ![Moon over the winter forest](my-2026-year-in-review-71.jpg)
 ![Homemade burrito in the pan](my-2026-year-in-review-72.jpg)
@@ -220,7 +180,6 @@ Here's the mandatory mood setting picture gallery:
 ![Anton by the Captain Petko Voivoda monument](my-2026-year-in-review-149.jpg)
 ![Sunset over the street](my-2026-year-in-review-150.jpg)
 ![Harry Potter and the Deathly Hallows](my-2026-year-in-review-151.jpg)
-![Twilight over the rooftops](my-2026-year-in-review-152.jpg)
 ![Spit roast over the fire](my-2026-year-in-review-153.jpg)
 ![Moon over the balcony](my-2026-year-in-review-154.jpg)
 ![Anton on the bear statue at the airport](my-2026-year-in-review-155.jpg)
@@ -251,7 +210,6 @@ Here's the mandatory mood setting picture gallery:
 ![Yellow pepper growing at home](my-2026-year-in-review-181.jpg)
 ![Old building in central Helsinki](my-2026-year-in-review-182.jpg)
 ![Mölkky in the park](my-2026-year-in-review-183.jpg)
-![Shrimp in garlic butter](my-2026-year-in-review-185.jpg)
 ![Sunset by the sea](my-2026-year-in-review-186.jpg)
 ![Harry Potter and the Deathly Hallows - the final book](my-2026-year-in-review-187.jpg)
 ![Finished the Harry Potter series with Anton](my-2026-year-in-review-188.jpg)
@@ -270,14 +228,19 @@ Here's the mandatory mood setting picture gallery:
 ![Daddy will always be my king mug](my-2026-year-in-review-203.jpg)
 ![Arriving at Gatwick Airport](my-2026-year-in-review-204.jpg)
 ![Bageling is happening](my-2026-year-in-review-205.jpg)
+![Bagel sandwiches](my-2026-year-in-review-57.jpg)
 ![Fish and chips](my-2026-year-in-review-206.jpg)
 ![Dinner out](my-2026-year-in-review-207.jpg)
+![Pelicans by the water](my-2026-year-in-review-58.jpg)
 ![Autumn river view](my-2026-year-in-review-208.jpg)
 ![Parakeet in the park](my-2026-year-in-review-209.jpg)
 ![Twisted old tree](my-2026-year-in-review-210.jpg)
 ![Fresh mangosteen](my-2026-year-in-review-211.jpg)
 ![Hedgehog habitat sign](my-2026-year-in-review-213.jpg)
 ![Arthur's Seat](my-2026-year-in-review-214.jpg)
+![Union Jack and Saltire flags on a street in Edinburgh](my-2026-year-in-review-59.jpg)
+![Afternoon tea](my-2026-year-in-review-60.jpg)
+![Autumn in Edinburgh](my-2026-year-in-review-61.jpg)
 ![Dried flowers at the café](my-2026-year-in-review-215.jpg)
 ![London and Edinburgh fridge magnets](my-2026-year-in-review-216.jpg)
 ![Kitchen at home](my-2026-year-in-review-218.jpg)
@@ -309,7 +272,7 @@ I suppose we have a good mixture of accomplished items and ones I couldn't or ju
 
 ### 2️⃣0️⃣2️⃣6️⃣
 
-Every year I write some notes every month as the months pass by with my current thoughts at the time and it helps greatly when writing these posts. It helps me reflect better and better remember specific moments and emotions. And even though this is not necessarily in chronological order, I roughly start from the beginning of the year. And the first few thoughts on my mind are "Sunshine", "Soullinking", "I'm exactly where I need to be"...
+Every year I write some notes every month as the months pass by with my current thoughts at the time and it helps greatly when writing these posts. It helps me reflect better and better remember specific moments and emotions. And even though this is not necessarily in chronological order, I roughly start from the beginning of the year. And the first few thoughts on my mind are ... well, I can't write those, but I can perhaps say: "I'm exactly where I need to be"...
 
 #### "I'm exactly where I need to be"
 
@@ -356,47 +319,80 @@ It was such a vibe to go to my first "official" CrossFit competition on 7th Febr
 The event itself was a blast, after the first longer work out with power cleans and what nots I felt like I definitely needed to be on top of my nutrition and maximize my recovery during the day. But also the next events were gonna be relatively shorter sprints, or so I told myself. Event 2 was some rowing into some snatch complex. I did ok, think 70 or 75 kg on the power snatch + snatch complex. I did go very slow on the rower compared to others and it seems like that tanked my score the most. Spoilers: I ended up being the "golden middle", I suppose you could call it, or also knows as very average, 10 out of 20. I don't deem that a success and I do not think of it as a failure either, it was just the way things were. And that's ok. Last event had 2 parts and box jumps into wall balls, then in the second part double unders, which went ok that day - not my best, not my worst - you know how I do with double unders. If it's a good day it could go really well and if not, well, there's trippage every step of the way. Those were fine, but there was a lot of them - 100. Then finally, one of my strengths on the pull up bar - t2b and pull ups and I did pretty good on those.
 In the end, a lot of fun times, a great experience and lot's of lessons learnt too. Maybe in a competition setting you do need to push a lot more than you would normally. Especially if you want to have a good result; it's no longer "your friendly gym workout" haha. But it was nice to try do things on another turf (as other times I've been to other places to do workouts, it's always a bit interesting to do it in a new place). And it was a wake up call that people who show up there PUSH. Which is good. Maybe a bit disappointing because my strengths are with some more advanced skills like HSW and muscle ups for example, but those were not a part of this "beginner friendly" competition. Great experience, 10/10, would do again!
 
+<div class="post-social-icon">
+  <img src="/tiktok.svg" alt="TikTok" /> TikTok videos:
+</div>
+
+<div class="image-grid tiktok-or-ig-videos">
+
+[![first crossfit competition](my-2026-year-in-review-222.jpg)](https://www.tiktok.com/@jumpalottahigh/video/7604180381054618902)
+
+</div>
+
 ##### CrossFit Open 2026
 
 The open went well! It's always a vibe at the gym, watching the Friday night lights where some of our athletes perform the open workouts, and then we do it on the Saturday morning. I even got to participate in the friday night lights myself this year, which was very humbling and absolutely amazing! My favorite part was that the workout ended up begin good for me, or somewhat, the overhead carry walking lunges were not my favorite, but the pull ups, c2b, ring musle ups, absolutely were <3 I did it and finished with 8 RMU which was decent. I re-did the event randomly and casually the morning after and ended with with 9 RMU instead as final score.
 
-TODO: pictures from event
-TODO: video from tiktok
+<div class="post-social-icon">
+  <img src="/tiktok.svg" alt="TikTok" /> TikTok videos:
+</div>
+
+<div class="image-grid tiktok-or-ig-videos">
+
+[![crossfit open 26.2](my-2026-year-in-review-224.jpg)](https://www.tiktok.com/@jumpalottahigh/video/7614235683149942038)
+</div>
 
 ##### Spring Throwdown
 
-I once again found myself looking forward to this comp and going there with a good vibe and ready to have fun! It would appear it's rather contagious to go to competitions. Things were very well organized, it felt as if I was on "home turf" because the event was organized by some of our gym owners and there were a LOT of volunteers from our gym too helping out <3.
+I once again found myself looking forward to this comp and going there with a good vibe and ready to have fun! It would appear it's rather contagious to go to competitions. Things were very well organized, it felt as if I was on "home turf" because the event was organized by some of our gym owners and there were a LOT of volunteers from our gym too helping out <3. The vibes were vibing, the events were nice, I was somewhat satisfied with my performance, although to be honest, it showed and taught me yet again that if you want to compete you need to go beyond the average pace of a good challenge in a workout, you would really need to push some limits. I did not that much, specifically, I know for a fact many times I'm a lot closer to being more conservative on the row, on the bike, and "save" energy and keep heart rate lower for the other bits. In theory, good strat, in practice, you fall behind and you can't catch up later in other movements. It' tricky, it just seems that if you want to compete many times it just has to be "all gas, no breaks". I need more practice and yes, I need to push more. But either way, I had a lot of fun and a great experience in this one!
 
-[TODO: FIRST FINAL EDIT: UP TO HERE]
-TODO:
+<div class="post-social-icon">
+  <img src="/tiktok.svg" alt="TikTok" /> TikTok videos:
+</div>
+
+<div class="image-grid tiktok-or-ig-videos">
+
+[![spring throwdown](my-2026-year-in-review-232.jpg)](https://www.tiktok.com/@jumpalottahigh/video/7643533595495353622)
+
+</div>
 
 ##### Murph
 
-Negative. No murph this year sadly :( Was in the hospital with rhabdo - more on that a bit below.
+Negative. No murph this year sadly :( Was in the hospital with rhabdo - more on that a bit below. A bit sad to not do Murph this year, for the first time in the past 4-5 years, but it's ok, I'll focus on having a great time with it next year! I am excited for it!
 
 ##### PRs and achievements
 
-TODO:
+Some notable mentions from this year:
 
-TODO: FIX THE DATA IN THIS TABLE (still check: CrossFit Open numbers, Jackie, DT if necessary).
+| Movement     | Score           |
+| ------------ | --------------- |
+| Snatch       | 90kg (+10kg 🆕) |
+| BMU unbroken | 22 (+2 🆕)      |
+| Clean & Jerk | 100kg (+5kg 🆕) |
+| Clean        | 113kg (+5kg 🆕) |
+| Cooper       | 2.87km          |
+| 10km         | 48:10           |
+| Longest run  | 15km (+5km 🆕)  |
 
-Some stats as of December 2026:
+Sports and especially CrossFit are an important and fundamental part of my life, and I'm here to remind myself this: I want to enjoy the process, I want to keep showing up and keep having fun! I know, that if I want REAL RESULTS, I should stop going to the classes and get a coach and specific programming and I will get the most results that way. I know that. I also know, that I have burned out on hobbies in the past because of over committing and making them "my job". I want to do CrossFit for the next 40 years, at least. So I'm ok with slower pace of results but having all the fun and joy and wanting to keep showing up <3. That being said, there are things that I do want to focus more on and really resolve in 2027. Like the shoulder imbalances and the scapula winging for example. It has been a great year of training with lot's of improvements, especially in the cardio and conditioning front. As always I'm very happy with the progress and can't wait to show up and do more in 2027 and HAVE FUN <3 <3 <3 !!!
 
-| Movement                | Score             | Movement      | Score             |
-| ----------------------- | ----------------- | ------------- | ----------------- |
-| Snatch                  | 90kg (+10kg 🆕)   | BMU unbroken  | 20 (unchanged)    |
-| BMU in a single workout | 70 (🆕)           | RMU           | 5 (unchanged)     |
-| Clean & Jerk            | 100kg (+5kg 🆕)   | Clean         | 113kg (+5kg 🆕)   |
-| Shoulder press          | 70kg (unchanged)  | Murph         | -                 |
-| Back squat              | 142kg (unchanged) | CrossFit Open | ~ 65th percentile |
-| Front squat             | 130kg (unchanged) | Jackie        | 6:37 (unchanged)  |
-| Deadlift                | 155kg             | DT            | 11:53 @ 60kg      |
+<div class="post-social-icon">
+  <img src="/tiktok.svg" alt="TikTok" /> TikTok videos:
+</div>
+
+<div class="image-grid tiktok-or-ig-videos">
+
+[![100kg push press pr](my-2026-year-in-review-223.jpg)](https://www.tiktok.com/@jumpalottahigh/video/7606416573598928130)
+[![road to 100kg snatch](my-2026-year-in-review-227.jpg)](https://www.tiktok.com/@jumpalottahigh/video/7617914504969538838)
+[![bar muscle ups, push ups and air squats](my-2026-year-in-review-229.jpg)](https://www.tiktok.com/@jumpalottahigh/video/7624225621886995734)
+[![power snatch doubles and clean and jerk](my-2026-year-in-review-230.jpg)](https://www.tiktok.com/@jumpalottahigh/video/7632339988037782806)
+
+</div>
 
 And this year I did a bunch of running in preparation for Hyrox and in my desire to do better in the Midnight run and so that naturally brings us to...
 
 #### <span id="hyrox" class="offset-top-nav">🏃‍♂️💨 Hyrox</span>
 
-TODO: add photos of hyrox 2 as well
 <div class="image-grid">
 
 ![Hyrox Helsinki 2026 Men Pro start list](my-2026-year-in-review-10.jpg)
@@ -412,11 +408,25 @@ Somethings I was decent at, others - it was clear I needed to improve but one th
 
 Race Day! I was ready, I was prepped, the only down side was that men pro starting times were someo of the last - 20:20 starting time. Not good for me. And I'm saying that as someone who enjoys going to 16:30 and 17:30 classes in the gym most of all. But 8pm - too late for me, did not feel peak and prime. HOWEVER! Joao was there in the next starting wave, Tim and Herman started before us, the whole place was packed with people and a massive vibe, Jonne Koski was racing doubles "for fun" too with some other skier guy, both pushing grazy pace. It was really, honestly quite the vibe and just being there felt awesome. I didn't warm up much but I did warm up a bit, started popping some electrolytes and have been already before the race, the whole day. Yet, that did not help!
 
-I started decent. Later when I looked at my results (and here, look at the results):
-TODO: add image of results
-I noticed my runs were ok, nothing to write home about, but for me, 5:00, 5:30 pace was perfect pace that was allowing me to move ok fast but also to recover a bit in those runs to be ready for some of the tougher stations. The first run was full on adrenaline, the ski station still felt like just a warm up and I tried to be consistent and not blow out, I think I did that part fine. Second run was fine too. So I arrive at the sled push. My friend was supporting me, she was judging too, and even took some clips of my struggles haha. But I did sled push fine in a decent time, maybe within the norm. It was heavy, my sled was getting stuck in some notch on the floor where some metal chaft door was raising thru the carpet, and I got insanely huge bruises on my arms (biceps) that I noticed later and I was like what the actual... It looked bad but it didn't hurt. Anywho. Another run, a bit more tricky after the sled push but I managed to try and recover before sled pull. I kind of knew and had an idea that sled pull will be my trickiest station and I had an idea from trials at OCR that it would just take me time for sure. I did my best, but yeah, I was SO SLOW on this station. I suppose I was resting a lot in a way, but there was no other way, it just felt very heavy for me to do those pulls and even if I really think I used decently good technique, still, it was just heavy and slow. After that however, running again was almost a joy. And after that, what came next? I think it was row - more recovery and rest, and after that run and after that burpees which were fine, nothing too crazy, another run, and I get into the lunges. This was "my favorite" and "least favorite" station at the same time. On one hand, it felt so privileged and amazing to have such nice friends support me <3 From my right side behind the fence Tim is shouting and telling me to keep going; on the left side Veneta is doing the same and both are taking clips too haha. Really, I felt happy and privileged to have such people in my life. But those lunges took time, took a tall on me, no dropping the 30kg sandbag, yes it's not super heavy, but keeping it on your shoulders for 7 mins and being so slow adds up. I felt my first cramps in my thighs - in my left quad. I changed positions and shifted so that I try to use more glutes to do the lunges - IT WORKED! Very happy about that. Ok, so far so good. Then I finished the station, I dropped the lunges bag, I go out of the station, I try running and ..... THE END..... CRAMPS IN MY CALVES! My old nemesis from the Helsinki Tough Viking in 2023. Unfortunate and so so annoying! I keep walking, I stop, I try running, I cramp... Many times. I think I did 500 meters from this last run. I quit the race there, unfortunately. Half a run left and 100 wall balls away from finishing the Men's Pro Hyrox competition and that was at the 1 hour and 20 minites or so mark. Clearly, I need to do better, but this time I was prepared - so I thought - I had electrolytes the whole day, I had electrolytes during the event, I carb loaded days before. Hmm, back to the drawing board! And a big learning moment. Perhaps I just need to train my calves better under fatigue, perhaps it's not about electrolytes and energy alone. I definitely need to speed my time too, that would help tremendously! Next time!
+<div class="image-grid">
+
+![Hyrox Helsinki May 2026 Men Pro splits - did not finish](my-2026-year-in-review-219.jpg)
+
+</div>
+
+I started decent. Later when I looked at my results I noticed my runs were ok, nothing to write home about, but for me, 5:00, 5:30 pace was perfect pace that was allowing me to move ok fast but also to recover a bit in those runs to be ready for some of the tougher stations. The first run was full on adrenaline, the ski station still felt like just a warm up and I tried to be consistent and not blow out, I think I did that part fine. Second run was fine too. So I arrive at the sled push. My friend was supporting me, she was judging too, and even took some clips of my struggles haha. But I did sled push fine in a decent time, maybe within the norm. It was heavy, my sled was getting stuck in some notch on the floor where some metal chaft door was raising thru the carpet, and I got insanely huge bruises on my arms (biceps) that I noticed later and I was like what the actual... It looked bad but it didn't hurt. Anywho. Another run, a bit more tricky after the sled push but I managed to try and recover before sled pull. I kind of knew and had an idea that sled pull will be my trickiest station and I had an idea from trials at OCR that it would just take me time for sure. I did my best, but yeah, I was SO SLOW on this station. I suppose I was resting a lot in a way, but there was no other way, it just felt very heavy for me to do those pulls and even if I really think I used decently good technique, still, it was just heavy and slow. After that however, running again was almost a joy. And after that, what came next? I think it was row - more recovery and rest, and after that run and after that burpees which were fine, nothing too crazy, another run, and I get into the lunges. This was "my favorite" and "least favorite" station at the same time. On one hand, it felt so privileged and amazing to have such nice friends support me <3 From my right side behind the fence Tim is shouting and telling me to keep going; on the left side Veneta is doing the same and both are taking clips too haha. Really, I felt happy and privileged to have such people in my life. But those lunges took time, took a tall on me, no dropping the 30kg sandbag, yes it's not super heavy, but keeping it on your shoulders for 7 mins and being so slow adds up. I felt my first cramps in my thighs - in my left quad. I changed positions and shifted so that I try to use more glutes to do the lunges - IT WORKED! Very happy about that. Ok, so far so good. Then I finished the station, I dropped the lunges bag, I go out of the station, I try running and ..... THE END..... CRAMPS IN MY CALVES! My old nemesis from the Helsinki Tough Viking in 2023. Unfortunate and so so annoying! I keep walking, I stop, I try running, I cramp... Many times. I think I did 500 meters from this last run. I quit the race there, unfortunately. Half a run left and 100 wall balls away from finishing the Men's Pro Hyrox competition and that was at the 1 hour and 20 minites or so mark. Clearly, I need to do better, but this time I was prepared - so I thought - I had electrolytes the whole day, I had electrolytes during the event, I carb loaded days before. Hmm, back to the drawing board! And a big learning moment. Perhaps I just need to train my calves better under fatigue, perhaps it's not about electrolytes and energy alone. I definitely need to speed my time too, that would help tremendously! Next time!
 
 So obviously, this is not the end of it! I'm coming back and finishing the Men's Pro Hyrox sooner or later. In fact, during the summer I did a bunch of work on improving cardio capacity, calf strength, faster running, and work under fatigue. And, of course, my focus is still on CrossFit anyway, but to a large extent they supplement each other well. And as I'm writing this now, I just signed up for Hyrox Helsinki again now in December, but this time "for fun and giggles" in the Open division. I'm not trying to say it's gonna be piss easy, but of course a lot of the weights are scaled down, so I'd love to show up and finish it with a good time, ideally anything sub 1:15. I'll come update this post later after the race in 10 days :D
+
+<div class="post-social-icon">
+  <img src="/tiktok.svg" alt="TikTok" /> TikTok videos:
+</div>
+
+<div class="image-grid tiktok-or-ig-videos">
+
+[![first hyrox](my-2026-year-in-review-231.jpg)](https://www.tiktok.com/@jumpalottahigh/video/7638287931404225814)
+
+</div>
 
 [Edit: 20th December 2026}
 
@@ -428,22 +438,15 @@ Maybe we can look at the splits for both races and compare side by side:
 
 <div class="image-grid">
 
+Men Pro
 ![Hyrox Helsinki May 2026 Men Pro splits - did not finish](my-2026-year-in-review-219.jpg)
+
+Men Open
 ![Hyrox Helsinki December 2026 Open splits - finished in 47:36](my-2026-year-in-review-220.jpg)
 
 </div>
 
-TODO: update with new race outcome
-
-<div class="post-social-icon">
-  <img src="/tiktok.svg" alt="TikTok" /> TikTok videos:
-</div>
-
-<div class="image-grid tiktok-or-ig-videos">
-
-[![TODO](my-2026-year-in-review-4.jpg)](https://www.tiktok.com/@jumpalottahigh/video/TODO)
-
-</div>
+Lot's of very interesting learnings. Perhaps the biggest is "yes, I need to figure out my cramping issues"; Second biggest learning is "huh, the weights did not matter that much at all, perhaps except for the sled pull". Ski Erg for the exact same amount of seconds has me chuckeling :D I was definitely "resting" more on the row and on the farmers carries in the open weights, could have done faster and better. But in general I notice a lot of consistency in how I do that race and tbh, I do not see a lot of opportunity to improve. I definitely can't improve a lot on the run (well, maybe I can I guess, but it felt like I did close to my max on both races while still keeping heartrate low on that run and recovering). We'll see, back to the drawing board, this is not over :)
 
 #### <span id="helsinki-midnight-run" class="offset-top-nav">🌃 Helsinki Midnight Run</span>
 
@@ -455,13 +458,12 @@ TODO: update with new race outcome
 
 </div>
 
-TODO:
+My fastest 10k ever! I loved it! It got tough at km 7, but I managed to dig deep and that made me happy. This was my first 10km run that felt like a "race run". Not just jogging or running. I raced. And I felt like it. The weather was good, I don't remember if it was raining or not, I don't think so and it wasn't too cold, but it was a bit windy and a bit cold before the start. However, this year I was able to park quickly and actually warm up a bit and that helped. I was excited and motivated. Good fun, good vibes as always! I think I prefer the previous year's route more to run which goes down to Eira and then Merisatamaranta and then to Katajanokka. This one was going to Redi and back. It wasn't bad, just a different vibe, maybe I just got used to the previous route more from the past 2 years. But regardless this was fun!
 
-#### <span id="rhabdo" class="offset-top-nav">Rhabdomyolysis</span>
+#### <span id="rhabdo" class="offset-top-nav">🩺 Rhabdomyolysis</span>
 
 <div class="image-grid">
 
-![Long hospital parking tickets](my-2026-year-in-review-52.jpg)
 ![On an IV drip in the hospital bed](my-2026-year-in-review-53.jpg)
 ![Hospital breakfast selfie](my-2026-year-in-review-54.jpg)
 ![Empty hospital room with a wheelchair](my-2026-year-in-review-55.jpg)
@@ -481,6 +483,8 @@ I had time to think at the hospital. I was thinking of people <3 in my life. I a
 On the second day I started to feel much better, the levels of creatine kinese were going much lower and I was even taken off the IV drip as I've had more than enough liquids. I am proud that I forced myself to eat all the hospital food. Some things were pretty ok, even if very simple, the poridge was insanely bland and tasteless but ok. But on the second lunch I was to have macaroni and **pasta... is the only thing in the world I don't eat**. I could not stay hungry though. So I asked the nurses and I was able to order a pizza! That piece of lovely, fatty pizza tasted like paradise!
 
 It was very nice to soon go back home! I was excited and it felt good!
+
+However, the rhabdo story and drama wasn't completely over, and neither was the stress before the Bulgaria trip. My son was to come home a few days before the trip and he did and he had some "potential flue starting symptoms". No bueno. We did what we always do! Take a very good care, sauna, drinks with ginger, lemon and honey, crackers with avocado with a lot of garlic, I really strongly believe in those and they have helped me and my son many times quickly bounce back and many times prevent the incoming sickness before it even starts. It worked this time too! And then it was finally time for 1 more last drama on the Monday morning (we are about to fly to Bulgaria in the afternoon). The doctors call me and say that "potentially, perhaps" there's some bacteria in the hip joint fluid samples, but not sure and I should come there. I'm like, eeeer, can't really do that, I'm flying in a few hours. So the doctor said she would call her supervisor, and anyway they confirmed that there was a very low chance for bacterial infection as it only happened in 1 of the 3 samples and even that was very mild... So likely it was a false alarm... Ok then 😅 A bit interesting, but I'm grateful it wasn't a real thing, but boy, did they scare me there for a moment in the last second!
 
 #### <span id="bg" class="offset-top-nav">🇧🇬 Bulgaria trip</span>
 
@@ -511,39 +515,41 @@ It was very nice to soon go back home! I was excited and it felt good!
 
 The Bulgaria trip this year changed my life! It was a moment, well days full of moments, that I had been looking very much forward to that came to be. And what came to be I can never express in words; It was some of the happiest moments of my life! I would need to keep the details to myself, but I can just say that it was wholesome moments in good company.
 
-There was differences compared to previous Bulgarian trips from recent years - this year, for the first time ever my parents were actually back home in Bulgaria! Not in Cyprus as many years in the past. So, the appartment was full of people <3. My sister and her husband were of course also in Plovdiv so we met them and spent time with them.
+There was differences compared to previous Bulgaria trips from recent years - this year, for the first time ever my parents were actually back home in Bulgaria! Not in Cyprus as many years in the past. So, the appartment was full of people <3. My sister and her husband were of course also in Plovdiv so we met them and spent time with them.
 
 Spending time in Plovdiv, my hometown is always a vibe! Going to the top of the hill is very mandatory! This year I got to do it in an extra special way!
 
-TODO:
+We saw friends and caught up on life, chatted and laughed together, it's always such a special time. On one hand, it's the "life of the immigrant", reminding you that and feeling a bit like those friends are from a "past life", perhaps one that no longer exists, on the other hand, it's just the same as before! Same people, same connections. It's a good thing! I'm very grateful for having all of those friends in my life!
+
+Our time in Bulgaria was indeed a bit limited. There were times when I felt like I had enough and wanted to go back to Finland. There were times when I wanted to stay in Bulgaria longer, there were times I looked at Jupiter, Venus and the Moon all in one view (and as I had frequently looked at and taken pictures of that spring).
+
+![Twilight over the rooftops](my-2026-year-in-review-152.jpg)
+
+It was a really good trip, all in all!
+
+<div class="post-social-icon">
+  <img src="/instagram.svg" alt="Instagram" /> Instagram stories from the Bulgarian trip:
+</div>
+
+<div class="image-grid tiktok-or-ig-videos">
+
+[![BG trip part 1](my-2026-year-in-review-237.jpg)](https://www.instagram.com/stories/highlights/17955885573134853/)
+[![BG trip part 2](my-2026-year-in-review-238.jpg)](https://www.instagram.com/stories/highlights/18120337837665198/)
+
+</div>
 
 #### <span id="love" class="offset-top-nav">❤️ Love</span>
 
-<div class="song-link"><span class="song-link-title">🎵 <strong>Cinnamon Girl</strong> · Lana Del Rey</span><span class="song-link-sources"><a href="https://open.spotify.com/track/2mdEsXPu8ZmkHRRtAdC09e" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=DCYmJDO2_IE" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+Love is powerful. Love is such a fundamental and important human feeling and a deep way to connect. This part of the post is very tricky. Depending on when I write this, it can come out in 1 of 10 (or more) different ways. Sometimes you could feel so nearly blindly in love that you forget all else and then this would come from 1 angle. I have definitely felt that this year. Other times you might be feeling a bit more strong and sober about it, while still loving and have a more practical approach and a way of desribing it all.
 
-<iframe class="song-embed" src="https://open.spotify.com/embed/track/2mdEsXPu8ZmkHRRtAdC09e?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Cinnamon Girl by Lana Del Rey on Spotify"></iframe>
+I cannot expand on a lot of it. It's way too personal and I keep a lot of it to myself. But I can't and don't want to pretend that it's not important to me, it's not something that has shaped me up and had a profound impact on me. Love is important to me. Real, clean, unconditional, devoted love. Mutual. Long-lasting. Deep. Real and unseasoned.
 
-<div class="image-grid">
-
-![TODO](my-2026-year-in-review-7.jpg)
-
-</div>
-Love is powerful.
-Love is such a fundamental and important human feeling and a deep way to connect. This part of the post is very tricky. Depending on when I write this, it can come out in 1 of 10 (or more) different ways. Sometimes you could feel so nearly blindly in love that you forget all else and then this would come from 1 angle. I have definitely felt that this year. Other times you might be feeling a bit more strong and sober about it, while still loving and have a more practical approach and a way of desribing it all.
-
-ill eat pasta for you
-
-TODO:
+Maybe one interesting angle here, we can touch on today, is the thought of love and its impact on humans and the human connection. And this doesn't need to be romantic love. But we are these social creature who need that social connection, the depth of love for one another. And how is it that we display that and beam it out into the universe just outwards, or really directed to very specific others? What is the role on love for humanity?
+A channel I follow on YouTube - Yes Theory, one of their slogans, apart from "Seek Discomform", is "Love over fear". I love that! Pun not intended. It is very deep. It is profound. I know for me, personally, my choice is love, any day. You could live in the dread of the unknown or be worried about countless things in tough times, OR you can beam out love all around you anyway! Yes, there are moments when this is a lot more difficult to do than it is to say it. But especially in those diffiuclt moments it is ever so more important! Let that love guide you - whether it is a loved one, life, hobbies, family, whatever it may be. Approaching it with gratefulness and love outwards makes life better for all. And quite frankly, energy is contageous! What you beam out will come back reflected at you!
 
 #### <span id="health-and-wellbeing" class="offset-top-nav">🏥 Health and wellbeing</span>
 
-<div class="image-grid">
-
-![TODO](my-2026-year-in-review-7.jpg)
-
-</div>
-
-I'm grateful to have enjoyed a year of good health 🙏. Never taking that for granted. Ok, somehow with too much training I made into the hospital this year, oops, but I'm happy it all went well and honestly all in all my body is doing fine and I try to do the best for my body. I try to get enough rest and good recovery as always, sleep and nutrition are very important to me. My body weight has been fluctuating between 78-76-74-75 kilos. A goal of mine for next year is to perhaps get to and maintain around 78-80kg of bodyweight, and funnily enough, fats is what we need. I'm too lean and I need to increase a bit my fat percentage. I haven't done this on purpose, my metabolism is fast and that's how I've ended up being with training and how I eat, but I will try to improve and change that a bit next year.
+I'm grateful to have enjoyed a year of good health 🙏. Never taking that for granted. Ok, somehow with too much training I made it into the hospital this year, oops, but I'm happy it all went well and honestly all in all my body is doing fine and I try to do the best for my body. I try to get enough rest and good recovery as always, sleep and nutrition are very important to me. My body weight has been fluctuating between 78-76-74-75 kilos. A goal of mine for next year is to perhaps get to and maintain around 78-80kg of bodyweight, and funnily enough, fats is what we need. I'm too lean and I need to increase a bit my fat percentage. I haven't done this on purpose, my metabolism is fast and that's how I've ended up being with training and how I eat, but I will try to improve and change that a bit next year.
 
 #### 11 years of no smoking and 4 years of no drinking
 
@@ -555,8 +561,6 @@ Sobriety is something that has also made me very happy and started as a joke but
 
 Besides the rhabdo, I've had an unfortunate shoulder injury on September 21st. It's funny because all was going so well, days, weeks before that I had lifted my all time best PR in snatch of 90kg and then those pesky touch and go snatches with heavy weight, I got up to 75kg for tripples. But because it's TNG and a relatively new thing we are trying at the gym, I didn't have the focus and preparedness of a normal lift and on the 3rd catch my left shoulder collapsed down and heard the terrifying "hhhhrrrrtt" sound. I stopped immediatelly doing stuff but of course it was too late. Anyway, I'm grateful for everything then and since then, but it's been a long process. I haven't properlly snatched since then, I only tried finally handstand walking just a week or so ago (and I'm writing this in the end of December), I tried 2 RMUs and felt pressure in the left side. I've gone to what 3-4 physio sessions so far. And (I wish I could say I've done a better job at it) I've been doing physio exercisises on the regular. Things are improving, we are coming back, but it takes time to rebuild. BTW, BY NO MEANS THIS IS A COMPLAINT :D But I think at this point you get it - this is all about gratitude in the easy and the dark times and I mean it and I live by it <3 Trully and for real. I'm happy to be where I am and I'm happy I didn't have a bigger or worse injury. This is ok and I've been dealing with it fine. Initially it was very boring and a bit sad at the gym to only do sessions without much of the "fun" movements and activities which I enjoy a lot like handstand walks, ring muscle ups, etc. But we will come back and rebuild and honestly, this has been a big eye-opener and if I ever want to get to 100kg snatch I need to fix my imbalances between left and right side and shoulder and strengthen a lot of the smaller muscles in the shoulder area, and I'm excited about it and I'm on it!
 
-TODO: anything else to add more?
-
 #### <span id="always-half-full" class="offset-top-nav">🥛 Always glass half full!</span>
 
 I touched on this briefly above in the intro. "Always glass half full" is a beautiful mental model I love and it's all about positive expression. I'm not a manifesting guy, I don't understand it, I don't necessarily believe in it, but what I do know is that there's energy in us and around us and it does something. And when we are clean and come from a place of love and express that way, it helps us get the things we want trully.
@@ -564,108 +568,113 @@ Let's make this a bit less abstract and a whole lot simpler. You have a situatio
 
 Another component of this is what I call "positive expression". This is also a very simple tool. Instead of stating the lack of something you state the existence of something. Again, using the example about hours to do something, let's say you were supposed to have 8 hours for something but now that's down to 4. Instead of focusing on the 4 hours you "lost", you focus with gratitude on the 4 hours you do have! With real appreciation for them. In a way, this is the living embodiment of the glass half full mentality. That's what it's all about. It's simple and anyone can do it. But perhaps the reason why I find it so fascinating and powerful is because such a small and simple change in thought process and way to express yourself, makes a drastic change in hapiness levels, especially if you really mean it and believe it and find contentment within.
 
-A truth that many of us know and understand well, but nevertheless is "easier said than done" is that there is point in resenting and dreading a situation. The quicker you make your peace with it and move forward happy and content the better. The more likely you are to channel your energy into what matters. And a bit more on energy - you may sometimes find yourself a bit lost or just putting too much energy and focus into something you should perhaps be putting less energy into. It's ok to recognize that and pull some of your energy back from that thing and give it back to yourself. I'm not going to give a practical example of this, but you will know the right situation when you're in it. Remeber to always be KIND to YOURSELF. Very important!
+A truth that many of us know and understand well, but nevertheless is "easier said than done" is that there is no point in resenting and dreading a situation. The quicker you make your peace with it and move forward happy and content the better. The more likely you are to channel your energy into what matters. This is the embodiment of **"not living life in resistence with itself"**. And a bit more on energy - you may sometimes find yourself a bit lost or just putting too much energy and focus into something you should perhaps be putting less energy into. It's ok to recognize that and pull some of your energy back from that thing and give it back to yourself. I'm not going to give a practical example of this, but you will know the right situation when you're in it. Remeber to always be KIND to YOURSELF. Very important!
 
-I'm sorry if at this point this post becomes a bit too "preachy" and esoterric, however, my thoughts, my learnings, my discoveries, and that's what I want to share. In the hope that it helps even 1 other person deal with something difficult or just find new ways to a healthier and more balanced life, hence why I'm sharing my learnings and experiences.
-
-#### <span id="#" class="offset-top-nav">"Delusion it into existence"</span>
-
-Have you ever believed so deeply in something that you completely refused to see it not happening? Have you ever KNOWN SO HARD that something is meant to be? Convinced deeply it's gotta come to pass?
-
-TODO: write more
+I'm sorry if at this point this post becomes a bit too "preachy" and esoterric, however, my thoughts, my learnings, my discoveries, and that's what I want to share. In the hope that it helps even 1 other person deal with something difficult or just find new ways to a healthier and more balanced and more fullfilling life, hence why I'm sharing my learnings and experiences.
 
 #### <span id="human-in-the-age-of-ai" class="offset-top-nav">🤖 Being human in the age of AI</span>
 
 The importance of remaining human and being human in the age of AI is something I've been thinking about a lot this year. It's impossible to ignore the changes in our lives and neither should we.
 
-TODO: write more
+I wanted to write more on this here initially, but I will not even redact this section out. I will keep it here, but I will not write on it.
 
-BONUS: London and Edinburgh
-Georgi's stories section
+The main reason is because I like how the post has shaped so far this year - it tells stories and mostly, real life, simple, human stories. No point for AI discussions here and now, but changes are coming our way and we should enjoy the new tools but keep our humanity, creativity and social connections in tact!
 
-TODO: ORGANIZED ORDER OF TOPICS UP TO HERE
+#### <span id="georgi-stories" class="offset-top-nav">📺 Georgi's stories</span>
 
-ON BEING PRESENT and the importance of that (own section or include in existing?)
+<div class="post-social-icon">
+  <img src="/instagram.svg" alt="Instagram" /> Georgi's stories
+</div>
 
-RANDOM TOPICS:
+<div class="image-grid tiktok-or-ig-videos">
 
-- Finnish weather this year from march to today!
-- social media and georgi's stories (on and off IG)
-
-#### <span id="#" class="offset-top-nav">"I meant well, but I lost myself"</span>
-
-#### <span id="#" class="offset-top-nav">"Why do we love?"</span>
-
-#### <span id="#" class="offset-top-nav">"What do we do for love?"</span>
-
-#### <span id="#" class="offset-top-nav">"Losing myself is not an option and Georgi's testaments"</span>
-
-#### <span id="#" class="offset-top-nav">"Never let the old man in"</span>
-
-<!-- #### <span id="being-a-parent" class="offset-top-nav">Being a parent</span> -->
-
-Quitting TikTok
-
-<div class="image-grid">
-
-![TODO](my-2026-year-in-review-2.jpg)
+[![Georgi's stories 1-100](my-2026-year-in-review-233.jpg)](https://www.instagram.com/stories/highlights/18389149987130384/)
+[![Georgi's stories 100-200](my-2026-year-in-review-234.jpg)](https://www.instagram.com/stories/highlights/18325470982173929/)
+[![Georgi's stories 200-300](my-2026-year-in-review-235.jpg)](https://www.instagram.com/stories/highlights/17890898115461115/)
+[![Georgi's stories 300-365](my-2026-year-in-review-236.jpg)](https://www.instagram.com/stories/highlights/18060923027584791/)
 
 </div>
 
-TODO:
+In the beginning of this year I had a lot of thoughts and feelings around the topic of trully being PRESENT. Many of us can get caught in a trap where we sometimes (many times?) are not present. It is a very beautiful feeling to be present! I've had those thoughts many times over the years in various formats and levels. Maybe one practical example is doing a workout at the gym. In that moment you are likely focused only on the workout and everything else becomes background noise and quite frankly many times it even disappears. That's good and very healthy!
 
-#### <span id="content-creativity-inspiration" class="offset-top-nav">✍️ Content, creativity, inspiration</span>
+How is that connected with Georgi's stories? Hmm, well, there are parts of this project I enjoyed a lot and parts that I did not. It was not a fun thing to feel "forced" to go to IG every day. Especially earlier on. Later I got a bit used to it, so it annoyed me less. I'm not the biggest hater of social media, it has its usecases, but it's also something that many people struggle with. I do not, but even for me, there are aspects I enjoy and aspects I do not. In a perfect world, we would only and mostly socialize with other people in person and in private and in group chats. Those are always going to be my favorite. Yet, social media is a part of our lives too in some way.
 
-TODO
-
-"I'm exactly where I need to be"
-
-"Love alone is not enough."
-
-TODO: TOPIC: "Always glass half full" && "Living life without being in resistance to itself" && ...
-
-TODO: TOPIC: "Never let the old man in"
-
-- on being young, feeling young, age in general, bryan johnson and dont die, physiological and psychological age, what is age anyway?, experiecne in life?, longevity thru curiousity
+Anyway, I don't feel like going in depth on this one, it's not that big of an issue for me, and I hope people are able to navigate it well for themselves in a way that makes them happy! As for Georgi's stories, I'm happy I did it, it was a cool challenge and I appreciate coming up with it and sticking with it, there were a few tricky moments with it, a few hilarious moments, a few moments I wasn't sure what to post and many moments it was tricky to pick just 1 thing or the main focus what to post, moments where I needed help and moments I had a lot of fun with it, moments I didn't feel like posting at all. I shared in stories a part of what was important to me in my life and it was fun and came with some learnings from it for myself too.
 
 ### <span id="goals" class="offset-top-nav">2️⃣0️⃣2️⃣7️⃣</span>
 
 ### ⬜ Goals for 2027:
 
-- TODO:
-- read 5 books in 2027
-- workout and improve the calves cramp issues
-- get to and maintain 78-80kg body weight
+- ✨ Achieve long term vision
+- 🙏 Be on the right path
+- 📚 Read 5 books in 2027
+- 💪 Improve shoulder imbalances and scapula winging
+- 🦵 Figure out and improve the calves cramp issues
+- ⚖️ Get to and maintain 78-80kg body weight
+- 🏋️‍♀️ Have a lot of fun in CrossFit
+- 😆 Be happy, laugh a lot
 
-TODO: about the goal list
+These are my goals and they can be whatever I like, or as vague as I like, or as specific as I like. Here I'm just practicing kindness to myself and allowing myself to set whatever goals I like.
+This is not my full goal list for 2027. It's a few elements I'd like to record down in the blog post. They are important to me. And chasing goals can be an interesting thing - much as it can be a guiding light where we are headed towards, **life happens along the way**. That's a lot more important than any goal. Life is here and now, in this very moment, as you read this post. Life is already happening, what will you do now, what will you do next, right after you are done reading? Pick up the phone and text a loved one that you miss them and you appreciate them. Spend time with family. Laugh at something funny! Release yourself from the torment and thoughts of failure or that you think you didn't do enough. It will be ok, I promise!
 
 In conclusion. Hmmm. Roller coaster of a year, my positive and happy self want to say mostly in a good way! But when I close my eyes and think about it, what was it about? What's the title of 2026? How does it get stored in my heart and soul? A year of deep love, a year of transformation and ... torment, definitely a year of feelings. A year of progress? In what direction? I am reminded that progress is not always linear. You know, I am happy! And I am grateful! I appreciate the gift of life and the ability to live through and experience the things I did in this year. Was it always easy? ABSOLUTELY NOT! In fact, there were some of the biggest hardships and difficulties of my life so far in this year and just a handful of people know most all I've been through. Is this complaining? ABSOLUTELY NOT! I know why I'm here and why I went through what I went through. How are things going to be going forward? I have no clue, time will tell, but I will pray and hope for God's guidance and live my life "on my terms", with gratitude and positivity and beaming love into the world as much as I can. I choose so!
 
-TODO: Closing thoughts.
+TODO: Maybe remove this MUSIC, decide if to place or not:
 
-TODO: to all the peopole around me i value so much! social aspect, i havent focused on much but i appreciate tremendoursly
+<div class="song-link"><span class="song-link-title">🎵 <strong>That's All She Wrote</strong> · T.I., Eminem</span><span class="song-link-sources"><a href="https://open.spotify.com/track/6XAA7T9VHcqKQSzjmXAJ8o" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=NA-t-oZ53f0" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
 
-TODO: ask Iines, but search for her name and re-write sections if she wants me to
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/6XAA7T9VHcqKQSzjmXAJ8o?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="That&#x27;s All She Wrote by T.I. and Eminem on Spotify"></iframe>
 
-TODO: BONUS: - interactive section for some ways of the reader to interact, send messages button to IG, or smth else fun
+<div class="song-link"><span class="song-link-title">🎵 <strong>Four Quarters</strong> · PaceWon &amp; Mr. Green</span><span class="song-link-sources"><a href="https://open.spotify.com/track/5YcAudvGgLRI3CqWD2t9Pb" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=IbArMmmD0EM" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
 
-TODO: check on my tiktok account somehow when/what videos I posted and how to use them here without accessing my TikTok
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/5YcAudvGgLRI3CqWD2t9Pb?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Four Quarters by PaceWon &amp; Mr. Green on Spotify"></iframe>
 
-TODO: videos to take screenshots from (1 in hyrox, some in crossfit, ),
+<div class="song-link"><span class="song-link-title">🎵 <strong>Down On Me</strong> · Jeremih, 50 Cent</span><span class="song-link-sources"><a href="https://open.spotify.com/track/7seWbBQAm6wAxZTWXKeEED" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=_fbbxQKQdIc" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
 
-TODO: Add images froms Hyrox 2!
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/7seWbBQAm6wAxZTWXKeEED?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Down On Me by Jeremih and 50 Cent on Spotify"></iframe>
 
-TODO: fix some weirdly sized images in the grid
-Todo: cut pictures from: lifting videos, video with parrot,
+<div class="song-link"><span class="song-link-title">🎵 <strong>Rhythm of the Rain</strong> · Kno, Tom Hardison, Tunji</span><span class="song-link-sources"><a href="https://open.spotify.com/track/1pdBKfM3BhrrO9H2Z4QJNR" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=3YD9ugdXj_E" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
 
-The story of the turtle
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/1pdBKfM3BhrrO9H2Z4QJNR?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Rhythm of the Rain by Kno, Tom Hardison and Tunji on Spotify"></iframe>
 
-Georgi’s stories (full story)
+<div class="song-link"><span class="song-link-title">🎵 <strong>K.K.K.Y.</strong> · CunninLynguists</span><span class="song-link-sources"><a href="https://open.spotify.com/track/25Xq5vI9IM0QPttIJf9tF1" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=npSFbmmKImo" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
 
-BLOG: progress in life is not always linear; sometimes it looks like this (spiral); also it's important to think of "progress" in life as a personal instance, not based on societal principles or other people's personal progression paths
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/25Xq5vI9IM0QPttIJf9tF1?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="K.K.K.Y. by CunninLynguists on Spotify"></iframe>
 
-TODO: !! use my posts to start a new book - Years of Reflection and Lessons (come up with a good broad title and good format and use that to share good thoughts and chapters with the world)
+<div class="song-link"><span class="song-link-title">🎵 <strong>Fire in Her Eyes</strong> · CunninLynguists, The Grouch, Eligh</span><span class="song-link-sources"><a href="https://open.spotify.com/track/72knWBsfX7k1CpG2K6DNfS" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=e7zWGdvP_p8" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
 
-TODO: create Mp3 to be listend to with chat gpt or smth
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/72knWBsfX7k1CpG2K6DNfS?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Fire in Her Eyes by CunninLynguists, The Grouch and Eligh on Spotify"></iframe>
 
-UP TO SONG 37
+<div class="song-link"><span class="song-link-title">🎵 <strong>My Love</strong> · Justin Timberlake, T.I.</span><span class="song-link-sources"><a href="https://open.spotify.com/track/4NeOWqHmlrGRuBvsLJC9rL" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=xjpe7EGyiw8" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/4NeOWqHmlrGRuBvsLJC9rL?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="My Love by Justin Timberlake and T.I. on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Smokin' Love</strong> · Stick Figure, Collie Buddz</span><span class="song-link-sources"><a href="https://open.spotify.com/track/3D7cUXDEKLAFsoD10QRoiR" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=f31VXsoJbew" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/3D7cUXDEKLAFsoD10QRoiR?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Smokin&#x27; Love by Stick Figure and Collie Buddz on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Sunshine</strong> · Evil Ebenezer</span><span class="song-link-sources"><a href="https://open.spotify.com/track/5CSlIOlkQZt5qwlTBrEkYQ" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=2ma6yn646og" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/5CSlIOlkQZt5qwlTBrEkYQ?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Sunshine by Evil Ebenezer on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Beyond the Sun</strong> · CunninLynguists, J-Live</span><span class="song-link-sources"><a href="https://open.spotify.com/track/2CpP9fn0s3EQN4ErGEF7UX" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=Pqpj-HtJytk" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/2CpP9fn0s3EQN4ErGEF7UX?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Beyond the Sun by CunninLynguists and J-Live on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>On The Grind</strong> · Supersci, Chords</span><span class="song-link-sources"><a href="https://open.spotify.com/track/1LZ56yhDe3Jf1WJ75mzjGv" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=lCucNh9c-1Q" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/1LZ56yhDe3Jf1WJ75mzjGv?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="On The Grind by Supersci and Chords on Spotify"></iframe>
+
+<div class="song-link"><span class="song-link-title">🎵 <strong>Cinnamon Girl</strong> · Lana Del Rey</span><span class="song-link-sources"><a href="https://open.spotify.com/track/2mdEsXPu8ZmkHRRtAdC09e" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/watch?v=DCYmJDO2_IE" target="_blank" rel="noopener noreferrer">YouTube</a></span></div>
+
+<iframe class="song-embed" src="https://open.spotify.com/embed/track/2mdEsXPu8ZmkHRRtAdC09e?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Cinnamon Girl by Lana Del Rey on Spotify"></iframe>
+
+Final todo:
+
+- add avengers pic, add xmas bread pic
+- spell check run thru
+
+- show her examples of redaction and ask her what is ok for her (please no long painful discussions, im proud of her, i want to show in a tiny way the impact of her on my life, if not ok, ok i wont do it, but i will ask)
+- do i really have to remove the only 1 mention?!
+  (giving credit to her for her impact on my life is a high sign of appreciation and love)
+  (ive alreayd shown respect and a great deal of changes for her; she needs to show appreciation for it and compromise a tiny bit too, its not much to ask)

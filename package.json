@@ -56,6 +56,7 @@
     "prettier": "^3.2.5"
   },
   "overrides": {
+    "lmdb": "2.8.5",
     "punycode": "^2.3.1",
     "node-fetch@2": {
       "whatwg-url": "^14.2.0"
