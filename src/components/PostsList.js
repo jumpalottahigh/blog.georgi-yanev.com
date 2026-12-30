@@ -217,7 +217,7 @@ export default class PostsList extends React.Component {
       let searchParams = new URLSearchParams(
         `category=${e.target.dataset.filter}`
       )
-      navigate(`${location.pathname}?${searchParams.toString()}`)
+      navigate(`${window.location.pathname}?${searchParams.toString()}`)
     }
   }
 
@@ -237,7 +237,7 @@ export default class PostsList extends React.Component {
     if (this.props.filterCategoriesAndTagsFromURLParams == 'yes') {
       // Update the URL to reflect the filterd posts
       let searchParams = new URLSearchParams(`tag=${e.target.dataset.filter}`)
-      navigate(`${location.pathname}?${searchParams.toString()}`)
+      navigate(`${window.location.pathname}?${searchParams.toString()}`)
     }
   }
 
@@ -409,7 +409,7 @@ export default class PostsList extends React.Component {
             <a
               style={{ cursor: 'pointer' }}
               onClick={(e) => {
-                e.preventDefault
+                e.preventDefault()
                 this.setState((prevState) => ({
                   renderTags: !prevState.renderTags,
                 }))
@@ -449,7 +449,7 @@ export default class PostsList extends React.Component {
                   if (e.keyCode === 27) {
                     this.setState({ search: '' }, (e) => this.handleSearch(e))
                     // reset any query params from the page url
-                    navigate(`${location.pathname}`)
+                    navigate(`${window.location.pathname}`)
                   }
                 }}
                 onChange={this.handleSearch}

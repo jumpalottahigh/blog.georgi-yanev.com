@@ -7,6 +7,7 @@ import DiscussionEmbed from '../components/Disqus'
 import FeaturedGear from '../components/FeaturedGear'
 import FeedbackSection from '../components/FeedbackSection'
 import Layout from '../components/structure/layout'
+// import ListenToArticle from '../components/ListenToArticle'
 import PromoBanner from '../components/PromoBanner'
 import ReaderQuestions from '../components/ReaderQuestions'
 import ReadProgressLine from '../components/ReadProgressLine'
@@ -173,6 +174,7 @@ class BlogPostTemplate extends React.Component {
                 )}
               </div>
             </div>
+            {/* <ListenToArticle title={post.frontmatter.title} /> */}
             {showBanner && (
               <PromoBanner linkTo={bannerLink} imageName="stripe5" />
             )}

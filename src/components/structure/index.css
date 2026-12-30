@@ -1415,6 +1415,38 @@ button {
   width: 100%;
 }
 
+.blog-post-content .song-link {
+  align-items: center;
+  border: 1px solid rgba(127, 127, 127, 0.3);
+  border-radius: 999px;
+  display: inline-flex;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  gap: 6px 14px;
+  margin-bottom: 1.45rem;
+  padding: 6px 16px;
+}
+
+.blog-post-content .song-link-sources {
+  display: inline-flex;
+  gap: 12px;
+}
+
+.blog-post-content .song-embed {
+  border: 0;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 1.45rem;
+  max-width: 480px;
+}
+
+.blog-post-content .tts-reading {
+  background-color: rgba(1, 117, 216, 0.08);
+  border-radius: 4px;
+  box-shadow: 0 0 0 6px rgba(1, 117, 216, 0.08);
+  transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+
 .blog-post-content .post-social-icon {
   align-items: center;
   display: flex;

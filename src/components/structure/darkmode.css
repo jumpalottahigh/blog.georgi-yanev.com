@@ -83,6 +83,11 @@
   color: var(--dark-mode-link-color-hover) !important;
 }
 
+.dark-mode .blog-post-content .tts-reading {
+  background-color: rgba(209, 154, 102, 0.12);
+  box-shadow: 0 0 0 6px rgba(209, 154, 102, 0.12);
+}
+
 .dark-mode .main {
   background-color: var(--dark-mode-bg-color);
   color: var(--dark-mode-color);
